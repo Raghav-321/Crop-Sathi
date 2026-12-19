@@ -1,20 +1,34 @@
 """Streamlit keeps navigation and selections here. The API owns all predictions."""
 import os
+import sys
 from pathlib import Path
 import requests
 import pandas as pd
 import streamlit as st
 
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 if __name__ == "__main__":
     st.set_page_config(page_title="Crop-Sathi",page_icon="🌱",layout="wide")
-API = os.getenv("API_BASE_URL","http://127.0.0.1:8000").rstrip("/")
+API = os.getenv("API_BASE_URL","").rstrip("/")
 S = st.session_state
 PAGES = ["Crop Explorer","Yield Simulator","Crop Optimization"]
 
+@st.cache_resource
+def _local_client():
+    from fastapi.testclient import TestClient
+    from backend.main import app
+    return TestClient(app)
+
 def api(route, payload=None, **params):
+    method = "POST" if payload is not None else "GET"
     try:
-        response = requests.request("POST" if payload is not None else "GET",
-                                    API+route,json=payload,params=params,timeout=30)
+        if API:
+            response = requests.request(method,API+route,json=payload,params=params,timeout=30)
+        else:
+            response = _local_client().request(method,route,json=payload,params=params)
         if 200 <= response.status_code < 300:
             return response.json()
         detail = response.json().get("detail")
