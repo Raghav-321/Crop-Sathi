@@ -1,0 +1,16 @@
+fastapi==0.141.1
+uvicorn==0.53.0
+pydantic==2.13.5
+streamlit==1.68.0
+requests==2.32.5
+pandas==3.0.5
+numpy==2.4.0
+scikit-learn==1.9.0
+joblib==1.5.3
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+matplotlib==3.10.8
+pytest==9.1.1
+httpx==0.28.1
+anyio==4.15.1

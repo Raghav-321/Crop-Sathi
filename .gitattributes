@@ -1,0 +1,7 @@
+* text=auto
+*.joblib binary
+*.sqlite binary
+*.png binary
+*.pdf binary
+*.py text eol=lf
+*.csv text eol=lf

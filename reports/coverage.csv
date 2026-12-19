@@ -1,0 +1,1252 @@
+state_ut,crop,season,min,max,count
+Andhra Pradesh,Arecanut,Kharif,2013,2018,6
+Andhra Pradesh,Arecanut,Whole Year,2001,2011,7
+Andhra Pradesh,Arhar/Tur,Kharif,2001,2018,18
+Andhra Pradesh,Arhar/Tur,Rabi,2001,2018,12
+Andhra Pradesh,Bajra,Kharif,2001,2018,18
+Andhra Pradesh,Bajra,Rabi,2001,2018,18
+Andhra Pradesh,Banana,Whole Year,2001,2018,14
+Andhra Pradesh,Cashewnut,Kharif,2013,2018,6
+Andhra Pradesh,Cashewnut,Whole Year,2001,2011,9
+Andhra Pradesh,Castor seed,Kharif,2001,2018,18
+Andhra Pradesh,Castor seed,Rabi,2014,2018,5
+Andhra Pradesh,Coriander,Kharif,2013,2016,4
+Andhra Pradesh,Coriander,Rabi,2013,2018,6
+Andhra Pradesh,Coriander,Whole Year,2001,2011,9
+Andhra Pradesh,Cotton(lint),Kharif,2001,2018,18
+Andhra Pradesh,Cotton(lint),Rabi,2014,2018,5
+Andhra Pradesh,Cowpea(Lobia),Kharif,2012,2018,7
+Andhra Pradesh,Cowpea(Lobia),Rabi,2012,2018,7
+Andhra Pradesh,Dry chillies,Kharif,2001,2018,18
+Andhra Pradesh,Dry chillies,Rabi,2001,2018,18
+Andhra Pradesh,Garlic,Whole Year,2005,2011,3
+Andhra Pradesh,Ginger,Kharif,2013,2018,6
+Andhra Pradesh,Ginger,Rabi,2015,2016,2
+Andhra Pradesh,Ginger,Whole Year,2001,2011,9
+Andhra Pradesh,Gram,Kharif,2001,2018,7
+Andhra Pradesh,Gram,Rabi,2001,2018,18
+Andhra Pradesh,Groundnut,Kharif,2001,2018,18
+Andhra Pradesh,Groundnut,Rabi,2001,2018,18
+Andhra Pradesh,Horse-gram,Kharif,2001,2018,18
+Andhra Pradesh,Horse-gram,Rabi,2001,2018,18
+Andhra Pradesh,Jowar,Kharif,2001,2018,18
+Andhra Pradesh,Jowar,Rabi,2001,2018,18
+Andhra Pradesh,Linseed,Kharif,2013,2018,6
+Andhra Pradesh,Linseed,Rabi,2001,2011,9
+Andhra Pradesh,Maize,Kharif,2001,2018,18
+Andhra Pradesh,Maize,Rabi,2001,2018,18
+Andhra Pradesh,Mesta,Kharif,2001,2018,18
+Andhra Pradesh,Mesta,Rabi,2014,2015,2
+Andhra Pradesh,Moong(Green Gram),Kharif,2001,2018,18
+Andhra Pradesh,Moong(Green Gram),Rabi,2001,2018,18
+Andhra Pradesh,Niger seed,Kharif,2001,2011,9
+Andhra Pradesh,Niger seed,Rabi,2013,2018,6
+Andhra Pradesh,Oilseeds total,Kharif,2016,2018,3
+Andhra Pradesh,Oilseeds total,Rabi,2017,2018,2
+Andhra Pradesh,Onion,Kharif,2001,2018,18
+Andhra Pradesh,Onion,Rabi,2001,2018,18
+Andhra Pradesh,Other  Rabi pulses,Rabi,2001,2018,14
+Andhra Pradesh,Other Kharif pulses,Kharif,2001,2018,16
+Andhra Pradesh,Potato,Kharif,2013,2018,6
+Andhra Pradesh,Potato,Rabi,2013,2018,6
+Andhra Pradesh,Potato,Whole Year,2001,2011,9
+Andhra Pradesh,Ragi,Kharif,2001,2018,18
+Andhra Pradesh,Ragi,Rabi,2001,2018,18
+Andhra Pradesh,Rapeseed &Mustard,Kharif,2016,2016,1
+Andhra Pradesh,Rapeseed &Mustard,Rabi,2001,2018,16
+Andhra Pradesh,Rice,Kharif,2001,2018,18
+Andhra Pradesh,Rice,Rabi,2001,2018,18
+Andhra Pradesh,Safflower,Rabi,2001,2018,16
+Andhra Pradesh,Sesamum,Kharif,2001,2018,18
+Andhra Pradesh,Sesamum,Rabi,2001,2018,18
+Andhra Pradesh,Small millets,Kharif,2001,2018,18
+Andhra Pradesh,Small millets,Rabi,2001,2018,16
+Andhra Pradesh,Soyabean,Kharif,2003,2018,14
+Andhra Pradesh,Soyabean,Rabi,2013,2018,6
+Andhra Pradesh,Sugarcane,Whole Year,2001,2017,17
+Andhra Pradesh,Sunflower,Kharif,2001,2018,10
+Andhra Pradesh,Sunflower,Rabi,2013,2018,6
+Andhra Pradesh,Sunflower,Whole Year,2006,2011,4
+Andhra Pradesh,Sweet potato,Kharif,2013,2018,6
+Andhra Pradesh,Sweet potato,Rabi,2013,2018,6
+Andhra Pradesh,Sweet potato,Whole Year,2001,2011,9
+Andhra Pradesh,Tapioca,Kharif,2013,2018,6
+Andhra Pradesh,Tapioca,Rabi,2014,2018,5
+Andhra Pradesh,Tapioca,Whole Year,2001,2011,9
+Andhra Pradesh,Tobacco,Kharif,2013,2018,6
+Andhra Pradesh,Tobacco,Rabi,2013,2018,6
+Andhra Pradesh,Tobacco,Whole Year,2001,2012,12
+Andhra Pradesh,Urad,Kharif,2001,2018,18
+Andhra Pradesh,Urad,Rabi,2001,2018,18
+Andhra Pradesh,Wheat,Rabi,2001,2018,18
+Andhra Pradesh,other oilseeds,Kharif,2014,2018,3
+Andhra Pradesh,other oilseeds,Rabi,2003,2003,1
+Arunachal Pradesh,Arhar/Tur,Kharif,2017,2018,2
+Arunachal Pradesh,Dry chillies,Whole Year,2001,2018,18
+Arunachal Pradesh,Ginger,Whole Year,2001,2018,18
+Arunachal Pradesh,Groundnut,Kharif,2017,2018,2
+Arunachal Pradesh,Maize,Kharif,2001,2018,18
+Arunachal Pradesh,Masoor,Rabi,2017,2018,2
+Arunachal Pradesh,Moong(Green Gram),Kharif,2017,2018,2
+Arunachal Pradesh,Oilseeds total,Whole Year,2001,2015,15
+Arunachal Pradesh,Other  Rabi pulses,Rabi,2017,2018,2
+Arunachal Pradesh,Other Kharif pulses,Kharif,2017,2018,2
+Arunachal Pradesh,Peas & beans (Pulses),Kharif,2017,2018,2
+Arunachal Pradesh,Peas & beans (Pulses),Rabi,2017,2018,2
+Arunachal Pradesh,Potato,Whole Year,2001,2018,18
+Arunachal Pradesh,Rapeseed &Mustard,Rabi,2017,2018,2
+Arunachal Pradesh,Rice,Kharif,2001,2018,18
+Arunachal Pradesh,Sesamum,Kharif,2017,2018,2
+Arunachal Pradesh,Small millets,Kharif,2001,2018,18
+Arunachal Pradesh,Soyabean,Kharif,2017,2018,2
+Arunachal Pradesh,Sugarcane,Whole Year,2001,2018,18
+Arunachal Pradesh,Sunflower,Kharif,2017,2018,2
+Arunachal Pradesh,Turmeric,Whole Year,2001,2018,18
+Arunachal Pradesh,Urad,Kharif,2017,2018,2
+Arunachal Pradesh,Urad,Rabi,2017,2018,2
+Arunachal Pradesh,Wheat,Rabi,2001,2018,18
+Arunachal Pradesh,other oilseeds,Kharif,2017,2018,2
+Assam,Arecanut,Rabi,2011,2018,8
+Assam,Arecanut,Whole Year,2001,2009,7
+Assam,Arhar/Tur,Kharif,2001,2018,18
+Assam,Banana,Whole Year,2001,2018,16
+Assam,Black pepper,Whole Year,2008,2018,11
+Assam,Castor seed,Kharif,2001,2018,18
+Assam,Cotton(lint),Kharif,2001,2018,18
+Assam,Dry chillies,Whole Year,2001,2018,18
+Assam,Ginger,Whole Year,2008,2018,11
+Assam,Gram,Rabi,2001,2018,18
+Assam,Jute,Kharif,2001,2018,18
+Assam,Linseed,Rabi,2001,2018,18
+Assam,Maize,Kharif,2001,2018,16
+Assam,Masoor,Rabi,2002,2018,17
+Assam,Mesta,Kharif,2001,2018,18
+Assam,Moong(Green Gram),Rabi,2002,2018,17
+Assam,Niger seed,Kharif,2001,2018,18
+Assam,Onion,Whole Year,2001,2018,18
+Assam,Other  Rabi pulses,Rabi,2001,2018,7
+Assam,Peas & beans (Pulses),Rabi,2002,2018,17
+Assam,Potato,Whole Year,2001,2018,18
+Assam,Rapeseed &Mustard,Rabi,2001,2018,18
+Assam,Rice,Autumn,2001,2018,18
+Assam,Rice,Summer,2001,2018,18
+Assam,Rice,Winter,2001,2018,18
+Assam,Sesamum,Kharif,2001,2018,18
+Assam,Small millets,Kharif,2001,2018,18
+Assam,Sugarcane,Whole Year,2001,2018,18
+Assam,Sweet potato,Whole Year,2001,2018,18
+Assam,Tapioca,Whole Year,2001,2018,16
+Assam,Tobacco,Whole Year,2001,2018,18
+Assam,Turmeric,Whole Year,2001,2018,18
+Assam,Urad,Rabi,2002,2018,17
+Assam,Wheat,Rabi,2001,2018,18
+Bihar,Arhar/Tur,Kharif,2001,2018,18
+Bihar,Bajra,Kharif,2001,2018,18
+Bihar,Banana,Whole Year,2001,2005,5
+Bihar,Barley,Rabi,2001,2018,18
+Bihar,Castor seed,Kharif,2003,2018,12
+Bihar,Coriander,Whole Year,2001,2018,7
+Bihar,Dry chillies,Whole Year,2001,2008,6
+Bihar,Garlic,Whole Year,2001,2018,8
+Bihar,Ginger,Kharif,2001,2008,3
+Bihar,Ginger,Whole Year,2005,2018,3
+Bihar,Gram,Rabi,2001,2018,18
+Bihar,Groundnut,Kharif,2001,2018,14
+Bihar,Horse-gram,Kharif,2001,2018,14
+Bihar,Jowar,Kharif,2001,2018,18
+Bihar,Jute,Kharif,2001,2018,18
+Bihar,Khesari,Rabi,2001,2018,18
+Bihar,Linseed,Rabi,2001,2018,18
+Bihar,Maize,Autumn,2002,2018,12
+Bihar,Maize,Kharif,2004,2006,3
+Bihar,Maize,Rabi,2001,2018,18
+Bihar,Maize,Summer,2001,2018,18
+Bihar,Masoor,Rabi,2001,2018,18
+Bihar,Mesta,Kharif,2001,2018,18
+Bihar,Moong(Green Gram),Kharif,2001,2018,18
+Bihar,Moong(Green Gram),Summer,2003,2018,16
+Bihar,Onion,Rabi,2017,2018,2
+Bihar,Onion,Whole Year,2001,2008,6
+Bihar,Other  Rabi pulses,Rabi,2001,2018,16
+Bihar,Other Kharif pulses,Kharif,2001,2018,16
+Bihar,Peas & beans (Pulses),Rabi,2001,2018,18
+Bihar,Potato,Rabi,2017,2018,2
+Bihar,Potato,Whole Year,2001,2005,5
+Bihar,Potato,Winter,2017,2018,2
+Bihar,Ragi,Kharif,2001,2018,18
+Bihar,Rapeseed &Mustard,Rabi,2001,2018,18
+Bihar,Rice,Autumn,2001,2018,18
+Bihar,Rice,Kharif,2001,2001,1
+Bihar,Rice,Summer,2001,2018,18
+Bihar,Rice,Winter,2003,2018,16
+Bihar,Safflower,Kharif,2011,2011,1
+Bihar,Safflower,Rabi,2001,2018,12
+Bihar,Sannhamp,Kharif,2007,2018,9
+Bihar,Sannhamp,Whole Year,2003,2005,3
+Bihar,Sesamum,Kharif,2001,2018,16
+Bihar,Small millets,Kharif,2001,2018,16
+Bihar,Sugarcane,Whole Year,2001,2018,14
+Bihar,Sunflower,Kharif,2001,2005,5
+Bihar,Sunflower,Rabi,2007,2018,12
+Bihar,Sweet potato,Whole Year,2001,2005,5
+Bihar,Tobacco,Whole Year,2001,2018,14
+Bihar,Turmeric,Whole Year,2001,2018,8
+Bihar,Urad,Kharif,2001,2018,18
+Bihar,Wheat,Rabi,2001,2018,18
+Chhattisgarh,Arhar/Tur,Kharif,2001,2018,18
+Chhattisgarh,Bajra,Kharif,2001,2018,16
+Chhattisgarh,Bajra,Whole Year,2001,2018,18
+Chhattisgarh,Barley,Rabi,2001,2018,18
+Chhattisgarh,Castor seed,Kharif,2001,2018,14
+Chhattisgarh,Castor seed,Rabi,2014,2015,2
+Chhattisgarh,Coriander,Whole Year,2001,2018,18
+Chhattisgarh,Cotton(lint),Kharif,2001,2012,10
+Chhattisgarh,Cotton(lint),Whole Year,2014,2018,5
+Chhattisgarh,Dry chillies,Whole Year,2001,2018,18
+Chhattisgarh,Garlic,Whole Year,2001,2018,18
+Chhattisgarh,Ginger,Whole Year,2001,2018,18
+Chhattisgarh,Gram,Rabi,2001,2018,18
+Chhattisgarh,Groundnut,Kharif,2001,2018,18
+Chhattisgarh,Horse-gram,Kharif,2001,2018,18
+Chhattisgarh,Horse-gram,Rabi,2003,2018,14
+Chhattisgarh,Jowar,Kharif,2001,2012,12
+Chhattisgarh,Jowar,Whole Year,2014,2018,5
+Chhattisgarh,Jute,Kharif,2010,2018,9
+Chhattisgarh,Khesari,Rabi,2001,2018,18
+Chhattisgarh,Linseed,Rabi,2001,2018,16
+Chhattisgarh,Maize,Kharif,2001,2018,18
+Chhattisgarh,Masoor,Rabi,2001,2018,18
+Chhattisgarh,Mesta,Kharif,2001,2018,18
+Chhattisgarh,Moong(Green Gram),Kharif,2001,2018,18
+Chhattisgarh,Moong(Green Gram),Rabi,2001,2018,18
+Chhattisgarh,Niger seed,Kharif,2001,2018,18
+Chhattisgarh,Onion,Whole Year,2001,2018,18
+Chhattisgarh,Other  Rabi pulses,Rabi,2001,2018,18
+Chhattisgarh,Other Kharif pulses,Kharif,2001,2018,18
+Chhattisgarh,Peas & beans (Pulses),Rabi,2001,2018,18
+Chhattisgarh,Potato,Kharif,2007,2018,9
+Chhattisgarh,Potato,Rabi,2007,2018,9
+Chhattisgarh,Potato,Whole Year,2001,2010,6
+Chhattisgarh,Ragi,Kharif,2001,2018,16
+Chhattisgarh,Rapeseed &Mustard,Rabi,2001,2018,18
+Chhattisgarh,Rice,Kharif,2001,2018,18
+Chhattisgarh,Safflower,Rabi,2001,2018,18
+Chhattisgarh,Sannhamp,Kharif,2014,2018,5
+Chhattisgarh,Sannhamp,Whole Year,2001,2012,12
+Chhattisgarh,Sesamum,Kharif,2001,2018,18
+Chhattisgarh,Small millets,Kharif,2001,2018,18
+Chhattisgarh,Soyabean,Kharif,2001,2018,18
+Chhattisgarh,Sugarcane,Whole Year,2001,2018,18
+Chhattisgarh,Sunflower,Kharif,2001,2017,17
+Chhattisgarh,Sweet potato,Whole Year,2001,2018,18
+Chhattisgarh,Tobacco,Whole Year,2001,2018,16
+Chhattisgarh,Turmeric,Whole Year,2001,2018,18
+Chhattisgarh,Urad,Kharif,2001,2018,18
+Chhattisgarh,Urad,Rabi,2001,2018,18
+Chhattisgarh,Wheat,Rabi,2001,2018,18
+Goa,Arecanut,Whole Year,2001,2018,8
+Goa,Banana,Whole Year,2001,2018,8
+Goa,Black pepper,Whole Year,2001,2018,12
+Goa,Cashewnut,Whole Year,2001,2018,12
+Goa,Groundnut,Kharif,2001,2018,18
+Goa,Groundnut,Rabi,2001,2018,13
+Goa,Other  Rabi pulses,Rabi,2001,2018,13
+Goa,Other Kharif pulses,Kharif,2001,2018,13
+Goa,Ragi,Kharif,2001,2014,14
+Goa,Rice,Kharif,2001,2018,18
+Goa,Rice,Rabi,2001,2018,13
+Goa,Sugarcane,Whole Year,2001,2018,18
+Goa,Sweet potato,Whole Year,2017,2018,2
+Goa,other oilseeds,Whole Year,2018,2018,1
+Gujarat,Arhar/Tur,Kharif,2001,2018,18
+Gujarat,Bajra,Kharif,2001,2018,18
+Gujarat,Bajra,Summer,2001,2018,18
+Gujarat,Banana,Whole Year,2001,2018,16
+Gujarat,Castor seed,Kharif,2001,2018,18
+Gujarat,Cotton(lint),Kharif,2001,2018,18
+Gujarat,Dry chillies,Whole Year,2001,2018,18
+Gujarat,Garlic,Whole Year,2001,2018,18
+Gujarat,Gram,Rabi,2001,2018,18
+Gujarat,Groundnut,Kharif,2001,2018,18
+Gujarat,Groundnut,Summer,2001,2018,18
+Gujarat,Guar seed,Whole Year,2001,2018,18
+Gujarat,Jowar,Kharif,2001,2018,18
+Gujarat,Jowar,Rabi,2001,2018,18
+Gujarat,Maize,Kharif,2001,2018,18
+Gujarat,Maize,Rabi,2011,2018,8
+Gujarat,Maize,Summer,2011,2018,8
+Gujarat,Moong(Green Gram),Kharif,2001,2018,18
+Gujarat,Moong(Green Gram),Summer,2011,2018,8
+Gujarat,Moth,Kharif,2001,2018,18
+Gujarat,Onion,Rabi,2009,2018,8
+Gujarat,Onion,Summer,2012,2018,7
+Gujarat,Onion,Whole Year,2001,2007,7
+Gujarat,Other  Rabi pulses,Rabi,2001,2018,18
+Gujarat,Other Cereals,Kharif,2005,2018,14
+Gujarat,Other Cereals,Rabi,2005,2013,9
+Gujarat,Other Kharif pulses,Kharif,2001,2018,18
+Gujarat,Potato,Whole Year,2001,2018,18
+Gujarat,Ragi,Kharif,2001,2018,18
+Gujarat,Rapeseed &Mustard,Rabi,2001,2018,18
+Gujarat,Rice,Kharif,2001,2018,18
+Gujarat,Rice,Summer,2001,2018,18
+Gujarat,Sesamum,Kharif,2001,2018,18
+Gujarat,Sesamum,Summer,2011,2018,8
+Gujarat,Small millets,Kharif,2001,2004,4
+Gujarat,Small millets,Rabi,2001,2018,6
+Gujarat,Soyabean,Kharif,2011,2018,8
+Gujarat,Sugarcane,Whole Year,2001,2018,18
+Gujarat,Tobacco,Kharif,2009,2018,10
+Gujarat,Tobacco,Rabi,2010,2018,9
+Gujarat,Tobacco,Whole Year,2001,2007,7
+Gujarat,Urad,Kharif,2001,2018,18
+Gujarat,Urad,Summer,2011,2018,8
+Gujarat,Wheat,Rabi,2001,2018,18
+Haryana,Arhar/Tur,Kharif,2001,2018,18
+Haryana,Bajra,Kharif,2001,2018,18
+Haryana,Banana,Whole Year,2003,2003,1
+Haryana,Barley,Rabi,2001,2018,18
+Haryana,Castor seed,Kharif,2007,2018,12
+Haryana,Coriander,Whole Year,2009,2018,10
+Haryana,Cotton(lint),Kharif,2001,2018,18
+Haryana,Dry chillies,Whole Year,2001,2010,8
+Haryana,Garlic,Whole Year,2001,2018,13
+Haryana,Ginger,Kharif,2011,2012,2
+Haryana,Ginger,Whole Year,2014,2018,5
+Haryana,Gram,Rabi,2001,2018,18
+Haryana,Groundnut,Kharif,2001,2018,18
+Haryana,Guar seed,Kharif,2018,2018,1
+Haryana,Horse-gram,Kharif,2002,2018,17
+Haryana,Jowar,Kharif,2001,2018,18
+Haryana,Maize,Kharif,2001,2018,18
+Haryana,Masoor,Rabi,2001,2018,18
+Haryana,Moong(Green Gram),Kharif,2001,2018,18
+Haryana,Moth,Kharif,2001,2018,18
+Haryana,Onion,Whole Year,2001,2018,18
+Haryana,Other Kharif pulses,Kharif,2011,2011,1
+Haryana,Peas & beans (Pulses),Kharif,2014,2018,5
+Haryana,Peas & beans (Pulses),Rabi,2001,2018,18
+Haryana,Potato,Whole Year,2001,2018,18
+Haryana,Rapeseed &Mustard,Rabi,2001,2018,16
+Haryana,Rice,Kharif,2001,2018,18
+Haryana,Sannhamp,Kharif,2012,2013,2
+Haryana,Sannhamp,Whole Year,2001,2008,8
+Haryana,Sesamum,Kharif,2001,2018,18
+Haryana,Soyabean,Kharif,2011,2011,1
+Haryana,Sugarcane,Whole Year,2001,2018,18
+Haryana,Sunflower,Kharif,2011,2018,8
+Haryana,Sunflower,Rabi,2001,2009,9
+Haryana,Sweet potato,Whole Year,2001,2012,12
+Haryana,Tobacco,Whole Year,2012,2012,1
+Haryana,Turmeric,Whole Year,2011,2018,8
+Haryana,Urad,Kharif,2001,2018,18
+Haryana,Wheat,Rabi,2001,2018,18
+Haryana,other oilseeds,Rabi,2014,2018,5
+Himachal Pradesh,Arhar/Tur,Kharif,2001,2018,15
+Himachal Pradesh,Bajra,Kharif,2001,2018,16
+Himachal Pradesh,Barley,Rabi,2001,2018,18
+Himachal Pradesh,Coriander,Rabi,2006,2018,13
+Himachal Pradesh,Coriander,Whole Year,2002,2002,1
+Himachal Pradesh,Cotton(lint),Kharif,2002,2014,10
+Himachal Pradesh,Dry chillies,Kharif,2006,2016,9
+Himachal Pradesh,Dry chillies,Whole Year,2002,2002,1
+Himachal Pradesh,Garlic,Rabi,2006,2018,13
+Himachal Pradesh,Garlic,Whole Year,2002,2002,1
+Himachal Pradesh,Ginger,Kharif,2002,2015,8
+Himachal Pradesh,Gram,Rabi,2001,2018,15
+Himachal Pradesh,Groundnut,Kharif,2001,2018,15
+Himachal Pradesh,Horse-gram,Kharif,2001,2018,15
+Himachal Pradesh,Linseed,Rabi,2001,2018,15
+Himachal Pradesh,Maize,Kharif,2001,2018,18
+Himachal Pradesh,Masoor,Kharif,2001,2002,2
+Himachal Pradesh,Masoor,Rabi,2006,2018,11
+Himachal Pradesh,Moong(Green Gram),Kharif,2001,2018,15
+Himachal Pradesh,Moth,Kharif,2006,2018,11
+Himachal Pradesh,Onion,Rabi,2006,2018,9
+Himachal Pradesh,Onion,Whole Year,2002,2002,1
+Himachal Pradesh,Other  Rabi pulses,Rabi,2002,2018,3
+Himachal Pradesh,Other Kharif pulses,Kharif,2001,2018,15
+Himachal Pradesh,Peas & beans (Pulses),Kharif,2001,2016,11
+Himachal Pradesh,Peas & beans (Pulses),Rabi,2006,2018,11
+Himachal Pradesh,Potato,Kharif,2008,2018,11
+Himachal Pradesh,Potato,Rabi,2009,2018,10
+Himachal Pradesh,Potato,Whole Year,2002,2006,5
+Himachal Pradesh,Ragi,Kharif,2006,2018,13
+Himachal Pradesh,Rapeseed &Mustard,Rabi,2001,2018,15
+Himachal Pradesh,Rice,Kharif,2001,2018,18
+Himachal Pradesh,Sannhamp,Kharif,2006,2008,3
+Himachal Pradesh,Sesamum,Kharif,2001,2018,15
+Himachal Pradesh,Small millets,Kharif,2001,2018,15
+Himachal Pradesh,Soyabean,Kharif,2001,2018,15
+Himachal Pradesh,Sugarcane,Kharif,2008,2008,1
+Himachal Pradesh,Sugarcane,Whole Year,2001,2018,12
+Himachal Pradesh,Tobacco,Whole Year,2002,2002,1
+Himachal Pradesh,Turmeric,Kharif,2006,2018,11
+Himachal Pradesh,Turmeric,Whole Year,2002,2002,1
+Himachal Pradesh,Urad,Kharif,2001,2018,15
+Himachal Pradesh,Wheat,Rabi,2001,2018,18
+Jharkhand,Arhar/Tur,Kharif,2018,2018,1
+Jharkhand,Arhar/Tur,Rabi,2005,2016,12
+Jharkhand,Arhar/Tur,Winter,2009,2009,1
+Jharkhand,Bajra,Kharif,2018,2018,1
+Jharkhand,Barley,Rabi,2004,2004,1
+Jharkhand,Castor seed,Kharif,2018,2018,1
+Jharkhand,Gram,Rabi,2003,2018,16
+Jharkhand,Groundnut,Kharif,2018,2018,1
+Jharkhand,Horse-gram,Kharif,2018,2018,1
+Jharkhand,Jowar,Kharif,2018,2018,1
+Jharkhand,Linseed,Rabi,2018,2018,1
+Jharkhand,Maize,Autumn,2003,2016,12
+Jharkhand,Maize,Kharif,2018,2018,1
+Jharkhand,Maize,Rabi,2018,2018,1
+Jharkhand,Masoor,Rabi,2003,2018,12
+Jharkhand,Moong(Green Gram),Kharif,2018,2018,1
+Jharkhand,Niger seed,Kharif,2018,2018,1
+Jharkhand,Onion,Rabi,2005,2016,12
+Jharkhand,Other  Rabi pulses,Rabi,2018,2018,1
+Jharkhand,Other Kharif pulses,Kharif,2018,2018,1
+Jharkhand,Peas & beans (Pulses),Rabi,2015,2018,2
+Jharkhand,Potato,Rabi,2003,2016,14
+Jharkhand,Potato,Winter,2003,2016,12
+Jharkhand,Ragi,Autumn,2003,2016,12
+Jharkhand,Ragi,Kharif,2018,2018,1
+Jharkhand,Rapeseed &Mustard,Rabi,2003,2018,16
+Jharkhand,Rice,Autumn,2003,2016,12
+Jharkhand,Rice,Kharif,2018,2018,1
+Jharkhand,Rice,Winter,2003,2016,12
+Jharkhand,Safflower,Rabi,2018,2018,1
+Jharkhand,Sesamum,Kharif,2018,2018,1
+Jharkhand,Soyabean,Kharif,2018,2018,1
+Jharkhand,Sugarcane,Whole Year,2004,2014,9
+Jharkhand,Sunflower,Kharif,2018,2018,1
+Jharkhand,Sunflower,Rabi,2018,2018,1
+Jharkhand,Urad,Autumn,2016,2016,1
+Jharkhand,Urad,Kharif,2018,2018,1
+Jharkhand,Wheat,Rabi,2003,2018,16
+Karnataka,Arecanut,Whole Year,2001,2018,16
+Karnataka,Arhar/Tur,Kharif,2001,2018,18
+Karnataka,Bajra,Kharif,2001,2018,18
+Karnataka,Bajra,Rabi,2001,2011,11
+Karnataka,Bajra,Summer,2001,2018,14
+Karnataka,Banana,Whole Year,2003,2011,9
+Karnataka,Black pepper,Whole Year,2001,2018,18
+Karnataka,Cardamom,Whole Year,2003,2018,16
+Karnataka,Cashewnut,Whole Year,2009,2018,10
+Karnataka,Castor seed,Kharif,2001,2018,18
+Karnataka,Coriander,Whole Year,2001,2018,18
+Karnataka,Cotton(lint),Kharif,2001,2018,12
+Karnataka,Cotton(lint),Rabi,2011,2018,8
+Karnataka,Cotton(lint),Summer,2013,2015,3
+Karnataka,Cotton(lint),Whole Year,2006,2009,4
+Karnataka,Cowpea(Lobia),Kharif,2011,2018,8
+Karnataka,Cowpea(Lobia),Rabi,2011,2018,8
+Karnataka,Cowpea(Lobia),Summer,2013,2018,6
+Karnataka,Dry chillies,Kharif,2008,2018,9
+Karnataka,Dry chillies,Rabi,2008,2017,10
+Karnataka,Dry chillies,Summer,2008,2017,10
+Karnataka,Dry chillies,Whole Year,2001,2004,4
+Karnataka,Garlic,Whole Year,2003,2018,16
+Karnataka,Ginger,Kharif,2001,2004,4
+Karnataka,Ginger,Whole Year,2006,2018,13
+Karnataka,Gram,Rabi,2001,2018,18
+Karnataka,Groundnut,Kharif,2001,2018,18
+Karnataka,Groundnut,Rabi,2003,2018,16
+Karnataka,Groundnut,Summer,2013,2018,6
+Karnataka,Horse-gram,Kharif,2001,2018,18
+Karnataka,Horse-gram,Rabi,2001,2018,18
+Karnataka,Jowar,Kharif,2001,2018,18
+Karnataka,Jowar,Rabi,2001,2018,18
+Karnataka,Jowar,Summer,2001,2018,18
+Karnataka,Linseed,Rabi,2001,2018,18
+Karnataka,Maize,Kharif,2001,2018,18
+Karnataka,Maize,Rabi,2001,2018,18
+Karnataka,Maize,Summer,2001,2018,18
+Karnataka,Mesta,Kharif,2001,2004,4
+Karnataka,Mesta,Whole Year,2006,2018,13
+Karnataka,Moong(Green Gram),Kharif,2001,2018,18
+Karnataka,Moong(Green Gram),Rabi,2001,2018,18
+Karnataka,Moong(Green Gram),Summer,2016,2018,3
+Karnataka,Niger seed,Kharif,2001,2018,18
+Karnataka,Onion,Kharif,2008,2018,11
+Karnataka,Onion,Rabi,2008,2018,11
+Karnataka,Onion,Summer,2008,2018,11
+Karnataka,Onion,Whole Year,2001,2004,4
+Karnataka,Other  Rabi pulses,Rabi,2001,2018,18
+Karnataka,Other Kharif pulses,Kharif,2001,2018,18
+Karnataka,Peas & beans (Pulses),Kharif,2011,2011,1
+Karnataka,Peas & beans (Pulses),Rabi,2011,2011,1
+Karnataka,Peas & beans (Pulses),Summer,2011,2011,1
+Karnataka,Potato,Kharif,2008,2018,11
+Karnataka,Potato,Rabi,2008,2018,11
+Karnataka,Potato,Summer,2008,2018,11
+Karnataka,Potato,Whole Year,2001,2004,4
+Karnataka,Ragi,Kharif,2001,2018,18
+Karnataka,Ragi,Rabi,2001,2018,18
+Karnataka,Ragi,Summer,2001,2018,18
+Karnataka,Rapeseed &Mustard,Kharif,2007,2018,7
+Karnataka,Rapeseed &Mustard,Rabi,2001,2011,8
+Karnataka,Rice,Kharif,2001,2018,18
+Karnataka,Rice,Rabi,2001,2018,18
+Karnataka,Rice,Summer,2001,2018,18
+Karnataka,Safflower,Rabi,2001,2018,18
+Karnataka,Sannhamp,Whole Year,2001,2018,18
+Karnataka,Sesamum,Kharif,2001,2018,18
+Karnataka,Small millets,Kharif,2001,2018,16
+Karnataka,Soyabean,Kharif,2001,2018,18
+Karnataka,Sugarcane,Whole Year,2001,2018,16
+Karnataka,Sunflower,Kharif,2001,2018,18
+Karnataka,Sunflower,Rabi,2001,2018,18
+Karnataka,Sunflower,Summer,2001,2018,18
+Karnataka,Sweet potato,Whole Year,2003,2018,16
+Karnataka,Tapioca,Whole Year,2003,2018,16
+Karnataka,Tobacco,Whole Year,2003,2018,14
+Karnataka,Turmeric,Whole Year,2001,2018,18
+Karnataka,Urad,Kharif,2001,2018,18
+Karnataka,Urad,Rabi,2001,2018,18
+Karnataka,Urad,Summer,2016,2018,3
+Karnataka,Wheat,Rabi,2001,2018,18
+Kerala,Arecanut,Whole Year,2001,2018,18
+Kerala,Arhar/Tur,Whole Year,2013,2018,6
+Kerala,Banana,Whole Year,2001,2018,18
+Kerala,Black pepper,Whole Year,2001,2018,18
+Kerala,Cardamom,Whole Year,2001,2018,16
+Kerala,Cashewnut,Whole Year,2001,2018,18
+Kerala,Cotton(lint),Kharif,2001,2009,9
+Kerala,Cotton(lint),Whole Year,2017,2018,2
+Kerala,Cowpea(Lobia),Whole Year,2013,2014,2
+Kerala,Garlic,Whole Year,2001,2018,15
+Kerala,Ginger,Whole Year,2001,2018,18
+Kerala,Groundnut,Kharif,2001,2009,9
+Kerala,Groundnut,Whole Year,2013,2018,6
+Kerala,Horse-gram,Whole Year,2013,2014,2
+Kerala,Jowar,Kharif,2001,2009,9
+Kerala,Jowar,Whole Year,2013,2018,6
+Kerala,Maize,Whole Year,2013,2018,6
+Kerala,Moong(Green Gram),Whole Year,2013,2014,2
+Kerala,Onion,Whole Year,2013,2018,6
+Kerala,Other Cereals,Kharif,2005,2009,5
+Kerala,Other Kharif pulses,Kharif,2016,2018,3
+Kerala,Potato,Whole Year,2012,2018,7
+Kerala,Ragi,Kharif,2001,2009,9
+Kerala,Ragi,Whole Year,2013,2018,6
+Kerala,Rice,Autumn,2001,2018,18
+Kerala,Rice,Summer,2001,2018,18
+Kerala,Rice,Winter,2001,2018,18
+Kerala,Sesamum,Kharif,2001,2011,11
+Kerala,Sesamum,Whole Year,2013,2018,6
+Kerala,Small millets,Whole Year,2013,2018,6
+Kerala,Soyabean,Whole Year,2013,2015,3
+Kerala,Sugarcane,Whole Year,2001,2018,18
+Kerala,Sweet potato,Whole Year,2001,2018,15
+Kerala,Tapioca,Whole Year,2001,2018,18
+Kerala,Tobacco,Whole Year,2001,2018,16
+Kerala,Turmeric,Whole Year,2001,2018,18
+Kerala,Urad,Whole Year,2013,2014,2
+Kerala,Wheat,Whole Year,2015,2018,4
+Madhya Pradesh,Arhar/Tur,Kharif,2001,2018,16
+Madhya Pradesh,Bajra,Kharif,2001,2018,16
+Madhya Pradesh,Banana,Whole Year,2002,2018,12
+Madhya Pradesh,Barley,Kharif,2012,2018,7
+Madhya Pradesh,Barley,Rabi,2001,2008,6
+Madhya Pradesh,Castor seed,Kharif,2001,2018,12
+Madhya Pradesh,Coriander,Whole Year,2001,2018,14
+Madhya Pradesh,Cotton(lint),Kharif,2001,2018,16
+Madhya Pradesh,Cowpea(Lobia),Kharif,2010,2010,1
+Madhya Pradesh,Cowpea(Lobia),Rabi,2010,2010,1
+Madhya Pradesh,Dry chillies,Whole Year,2001,2018,10
+Madhya Pradesh,Garlic,Whole Year,2001,2018,14
+Madhya Pradesh,Ginger,Kharif,2001,2004,4
+Madhya Pradesh,Ginger,Whole Year,2010,2018,7
+Madhya Pradesh,Gram,Rabi,2001,2018,16
+Madhya Pradesh,Groundnut,Kharif,2001,2018,16
+Madhya Pradesh,Horse-gram,Kharif,2004,2018,15
+Madhya Pradesh,Horse-gram,Rabi,2004,2013,10
+Madhya Pradesh,Jowar,Kharif,2001,2018,18
+Madhya Pradesh,Jowar,Rabi,2001,2013,13
+Madhya Pradesh,Jute,Kharif,2016,2018,3
+Madhya Pradesh,Khesari,Rabi,2007,2013,5
+Madhya Pradesh,Linseed,Rabi,2001,2018,16
+Madhya Pradesh,Maize,Kharif,2001,2018,16
+Madhya Pradesh,Masoor,Rabi,2004,2018,13
+Madhya Pradesh,Mesta,Kharif,2012,2018,4
+Madhya Pradesh,Mesta,Whole Year,2010,2010,1
+Madhya Pradesh,Moong(Green Gram),Kharif,2006,2018,10
+Madhya Pradesh,Moong(Green Gram),Rabi,2010,2013,4
+Madhya Pradesh,Moong(Green Gram),Summer,2018,2018,1
+Madhya Pradesh,Niger seed,Kharif,2001,2018,16
+Madhya Pradesh,Onion,Whole Year,2001,2018,16
+Madhya Pradesh,Other  Rabi pulses,Rabi,2001,2018,8
+Madhya Pradesh,Other Cereals,Kharif,2016,2016,1
+Madhya Pradesh,Other Cereals,Rabi,2017,2017,1
+Madhya Pradesh,Other Kharif pulses,Kharif,2001,2017,7
+Madhya Pradesh,Peas & beans (Pulses),Rabi,2006,2018,11
+Madhya Pradesh,Potato,Whole Year,2002,2018,15
+Madhya Pradesh,Ragi,Kharif,2001,2013,9
+Madhya Pradesh,Rapeseed &Mustard,Rabi,2001,2018,16
+Madhya Pradesh,Rice,Kharif,2001,2018,16
+Madhya Pradesh,Safflower,Rabi,2001,2018,14
+Madhya Pradesh,Sannhamp,Kharif,2008,2013,3
+Madhya Pradesh,Sannhamp,Whole Year,2001,2010,4
+Madhya Pradesh,Sesamum,Kharif,2001,2005,5
+Madhya Pradesh,Sesamum,Whole Year,2007,2018,12
+Madhya Pradesh,Small millets,Kharif,2001,2018,15
+Madhya Pradesh,Small millets,Whole Year,2008,2008,1
+Madhya Pradesh,Soyabean,Kharif,2001,2018,16
+Madhya Pradesh,Sugarcane,Whole Year,2001,2018,18
+Madhya Pradesh,Sunflower,Kharif,2001,2006,6
+Madhya Pradesh,Sunflower,Rabi,2016,2017,2
+Madhya Pradesh,Sunflower,Whole Year,2012,2013,2
+Madhya Pradesh,Sweet potato,Whole Year,2002,2018,15
+Madhya Pradesh,Tobacco,Whole Year,2002,2013,8
+Madhya Pradesh,Turmeric,Whole Year,2001,2018,14
+Madhya Pradesh,Urad,Kharif,2004,2018,15
+Madhya Pradesh,Urad,Rabi,2004,2013,10
+Madhya Pradesh,Urad,Summer,2018,2018,1
+Madhya Pradesh,Wheat,Rabi,2001,2018,16
+Maharashtra,Arhar/Tur,Kharif,2001,2018,18
+Maharashtra,Bajra,Kharif,2001,2018,18
+Maharashtra,Castor seed,Kharif,2001,2018,16
+Maharashtra,Cotton(lint),Kharif,2001,2018,18
+Maharashtra,Gram,Rabi,2001,2018,18
+Maharashtra,Groundnut,Kharif,2001,2018,18
+Maharashtra,Groundnut,Summer,2001,2018,18
+Maharashtra,Jowar,Kharif,2001,2018,18
+Maharashtra,Jowar,Rabi,2001,2018,18
+Maharashtra,Linseed,Rabi,2001,2018,18
+Maharashtra,Maize,Kharif,2001,2018,18
+Maharashtra,Maize,Rabi,2001,2018,18
+Maharashtra,Maize,Summer,2002,2018,15
+Maharashtra,Moong(Green Gram),Kharif,2001,2018,18
+Maharashtra,Niger seed,Kharif,2001,2018,18
+Maharashtra,Other  Rabi pulses,Rabi,2001,2018,18
+Maharashtra,Other Cereals,Kharif,2017,2018,2
+Maharashtra,Other Cereals,Rabi,2017,2018,2
+Maharashtra,Other Cereals,Summer,2017,2018,2
+Maharashtra,Other Kharif pulses,Kharif,2001,2018,18
+Maharashtra,Other Summer Pulses,Summer,2017,2018,2
+Maharashtra,Ragi,Kharif,2001,2018,18
+Maharashtra,Rapeseed &Mustard,Rabi,2001,2018,14
+Maharashtra,Rice,Kharif,2001,2018,18
+Maharashtra,Rice,Summer,2001,2018,18
+Maharashtra,Safflower,Rabi,2001,2018,18
+Maharashtra,Sesamum,Kharif,2001,2018,18
+Maharashtra,Sesamum,Rabi,2001,2018,18
+Maharashtra,Sesamum,Summer,2017,2018,2
+Maharashtra,Small millets,Kharif,2001,2015,15
+Maharashtra,Small millets,Rabi,2001,2015,15
+Maharashtra,Soyabean,Kharif,2001,2018,18
+Maharashtra,Sugarcane,Whole Year,2001,2018,18
+Maharashtra,Sunflower,Kharif,2001,2018,18
+Maharashtra,Sunflower,Rabi,2001,2017,17
+Maharashtra,Sunflower,Summer,2001,2018,18
+Maharashtra,Tobacco,Whole Year,2014,2018,5
+Maharashtra,Urad,Kharif,2001,2018,18
+Maharashtra,Wheat,Rabi,2001,2018,18
+Maharashtra,other oilseeds,Summer,2016,2018,3
+Manipur,Arhar/Tur,Kharif,2009,2018,10
+Manipur,Banana,Whole Year,2001,2018,18
+Manipur,Cashewnut,Whole Year,2003,2017,4
+Manipur,Cotton(lint),Kharif,2001,2007,2
+Manipur,Cowpea(Lobia),Kharif,2009,2018,10
+Manipur,Dry chillies,Whole Year,2001,2018,18
+Manipur,Ginger,Kharif,2001,2018,18
+Manipur,Gram,Rabi,2009,2018,10
+Manipur,Groundnut,Kharif,2009,2018,10
+Manipur,Maize,Kharif,2001,2018,18
+Manipur,Maize,Rabi,2009,2018,10
+Manipur,Masoor,Rabi,2009,2018,10
+Manipur,Moong(Green Gram),Kharif,2009,2018,10
+Manipur,Onion,Whole Year,2001,2007,7
+Manipur,Other  Rabi pulses,Rabi,2009,2018,10
+Manipur,Other Kharif pulses,Kharif,2001,2018,18
+Manipur,Peas & beans (Pulses),Kharif,2001,2007,7
+Manipur,Peas & beans (Pulses),Rabi,2009,2018,10
+Manipur,Potato,Whole Year,2005,2018,14
+Manipur,Rapeseed &Mustard,Rabi,2001,2018,18
+Manipur,Rice,Kharif,2001,2018,18
+Manipur,Sesamum,Kharif,2001,2007,7
+Manipur,Soyabean,Kharif,2003,2018,16
+Manipur,Sugarcane,Whole Year,2003,2018,16
+Manipur,Sweet potato,Whole Year,2001,2004,4
+Manipur,Tapioca,Whole Year,2003,2003,1
+Manipur,Turmeric,Whole Year,2003,2018,16
+Manipur,Urad,Kharif,2009,2018,10
+Manipur,Wheat,Rabi,2009,2018,10
+Meghalaya,Arecanut,Rabi,2016,2018,3
+Meghalaya,Arecanut,Whole Year,2001,2014,9
+Meghalaya,Arhar/Tur,Kharif,2001,2018,16
+Meghalaya,Banana,Kharif,2010,2018,9
+Meghalaya,Banana,Whole Year,2003,2005,3
+Meghalaya,Black pepper,Rabi,2016,2018,3
+Meghalaya,Black pepper,Whole Year,2010,2014,5
+Meghalaya,Cashewnut,Rabi,2016,2018,3
+Meghalaya,Cashewnut,Whole Year,2003,2014,5
+Meghalaya,Castor seed,Kharif,2001,2014,12
+Meghalaya,Castor seed,Rabi,2016,2018,3
+Meghalaya,Coriander,Whole Year,2018,2018,1
+Meghalaya,Cotton(lint),Kharif,2001,2018,16
+Meghalaya,Cowpea(Lobia),Rabi,2014,2018,5
+Meghalaya,Dry chillies,Whole Year,2001,2018,13
+Meghalaya,Ginger,Kharif,2001,2018,16
+Meghalaya,Gram,Rabi,2001,2018,18
+Meghalaya,Jute,Kharif,2001,2018,16
+Meghalaya,Linseed,Rabi,2005,2018,14
+Meghalaya,Maize,Kharif,2001,2018,14
+Meghalaya,Maize,Whole Year,2013,2014,2
+Meghalaya,Masoor,Rabi,2010,2018,7
+Meghalaya,Mesta,Kharif,2001,2018,18
+Meghalaya,Onion,Rabi,2015,2018,4
+Meghalaya,Other  Rabi pulses,Rabi,2003,2011,9
+Meghalaya,Peas & beans (Pulses),Rabi,2010,2018,9
+Meghalaya,Potato,Summer,2015,2018,4
+Meghalaya,Potato,Whole Year,2001,2013,10
+Meghalaya,Potato,Winter,2015,2018,4
+Meghalaya,Rapeseed &Mustard,Rabi,2001,2018,18
+Meghalaya,Rice,Autumn,2005,2018,14
+Meghalaya,Rice,Kharif,2001,2003,3
+Meghalaya,Rice,Rabi,2011,2018,8
+Meghalaya,Rice,Summer,2005,2009,3
+Meghalaya,Rice,Winter,2005,2018,14
+Meghalaya,Sesamum,Kharif,2001,2014,12
+Meghalaya,Sesamum,Rabi,2016,2018,3
+Meghalaya,Small millets,Kharif,2001,2009,7
+Meghalaya,Small millets,Rabi,2011,2018,8
+Meghalaya,Soyabean,Kharif,2001,2018,12
+Meghalaya,Sugarcane,Whole Year,2001,2018,18
+Meghalaya,Sweet potato,Kharif,2010,2018,9
+Meghalaya,Sweet potato,Whole Year,2001,2005,5
+Meghalaya,Tapioca,Kharif,2010,2018,9
+Meghalaya,Tapioca,Whole Year,2001,2005,5
+Meghalaya,Tobacco,Rabi,2010,2018,9
+Meghalaya,Tobacco,Whole Year,2001,2008,6
+Meghalaya,Turmeric,Whole Year,2001,2018,13
+Meghalaya,Wheat,Rabi,2001,2018,18
+Mizoram,Arhar/Tur,Kharif,2001,2018,11
+Mizoram,Arhar/Tur,Rabi,2003,2018,3
+Mizoram,Cotton(lint),Kharif,2001,2018,18
+Mizoram,Cowpea(Lobia),Kharif,2011,2018,8
+Mizoram,Cowpea(Lobia),Rabi,2011,2018,8
+Mizoram,Groundnut,Kharif,2005,2005,1
+Mizoram,Maize,Kharif,2001,2018,18
+Mizoram,Maize,Rabi,2001,2018,18
+Mizoram,Masoor,Rabi,2001,2005,5
+Mizoram,Moong(Green Gram),Kharif,2002,2005,4
+Mizoram,Moong(Green Gram),Rabi,2002,2005,4
+Mizoram,Onion,Rabi,2011,2018,4
+Mizoram,Other  Rabi pulses,Rabi,2003,2018,14
+Mizoram,Other Kharif pulses,Kharif,2003,2018,14
+Mizoram,Potato,Kharif,2007,2018,12
+Mizoram,Potato,Rabi,2011,2018,6
+Mizoram,Potato,Whole Year,2001,2003,3
+Mizoram,Rapeseed &Mustard,Kharif,2005,2018,2
+Mizoram,Rapeseed &Mustard,Rabi,2001,2018,11
+Mizoram,Rice,Autumn,2011,2018,8
+Mizoram,Rice,Kharif,2001,2018,16
+Mizoram,Rice,Rabi,2007,2018,12
+Mizoram,Sesamum,Kharif,2001,2018,13
+Mizoram,Soyabean,Kharif,2001,2018,13
+Mizoram,Sugarcane,Whole Year,2001,2018,16
+Mizoram,Tapioca,Kharif,2005,2018,12
+Mizoram,Tapioca,Whole Year,2002,2003,2
+Mizoram,Tobacco,Kharif,2018,2018,1
+Mizoram,Tobacco,Whole Year,2001,2016,16
+Mizoram,Urad,Kharif,2002,2005,2
+Mizoram,Urad,Rabi,2002,2005,2
+Mizoram,other oilseeds,Kharif,2007,2009,3
+Mizoram,other oilseeds,Rabi,2007,2009,3
+Nagaland,Arhar/Tur,Kharif,2001,2018,18
+Nagaland,Bajra,Kharif,2001,2018,14
+Nagaland,Barley,Rabi,2001,2018,11
+Nagaland,Cardamom,Kharif,2007,2008,2
+Nagaland,Castor seed,Kharif,2010,2018,9
+Nagaland,Cotton(lint),Kharif,2001,2018,14
+Nagaland,Cowpea(Lobia),Kharif,2014,2018,5
+Nagaland,Dry chillies,Kharif,2008,2008,1
+Nagaland,Ginger,Kharif,2007,2018,9
+Nagaland,Gram,Rabi,2001,2018,14
+Nagaland,Groundnut,Kharif,2001,2018,18
+Nagaland,Horse-gram,Kharif,2011,2018,6
+Nagaland,Jowar,Kharif,2001,2018,18
+Nagaland,Jute,Kharif,2001,2018,18
+Nagaland,Linseed,Rabi,2001,2018,16
+Nagaland,Maize,Kharif,2001,2018,18
+Nagaland,Maize,Rabi,2004,2018,15
+Nagaland,Masoor,Rabi,2004,2018,13
+Nagaland,Mesta,Kharif,2010,2018,9
+Nagaland,Moong(Green Gram),Kharif,2001,2018,15
+Nagaland,Niger seed,Kharif,2001,2018,7
+Nagaland,Niger seed,Rabi,2015,2018,4
+Nagaland,Other  Rabi pulses,Rabi,2003,2018,10
+Nagaland,Other Cereals,Kharif,2018,2018,1
+Nagaland,Other Cereals,Rabi,2018,2018,1
+Nagaland,Other Kharif pulses,Kharif,2003,2018,8
+Nagaland,Peas & beans (Pulses),Kharif,2001,2018,16
+Nagaland,Peas & beans (Pulses),Rabi,2001,2018,16
+Nagaland,Potato,Kharif,2007,2010,4
+Nagaland,Potato,Rabi,2009,2018,10
+Nagaland,Potato,Whole Year,2001,2004,4
+Nagaland,Ragi,Kharif,2010,2018,9
+Nagaland,Rapeseed &Mustard,Rabi,2001,2018,18
+Nagaland,Rice,Kharif,2001,2018,18
+Nagaland,Rice,Rabi,2001,2018,13
+Nagaland,Sesamum,Kharif,2001,2018,18
+Nagaland,Small millets,Kharif,2001,2018,18
+Nagaland,Soyabean,Kharif,2001,2018,18
+Nagaland,Sugarcane,Kharif,2008,2018,9
+Nagaland,Sugarcane,Rabi,2005,2006,2
+Nagaland,Sugarcane,Whole Year,2001,2006,6
+Nagaland,Sunflower,Kharif,2001,2018,18
+Nagaland,Sunflower,Rabi,2001,2018,16
+Nagaland,Sweet potato,Kharif,2012,2018,7
+Nagaland,Tapioca,Kharif,2008,2018,11
+Nagaland,Turmeric,Kharif,2008,2008,1
+Nagaland,Urad,Kharif,2012,2012,1
+Nagaland,Urad,Rabi,2009,2018,8
+Nagaland,Wheat,Rabi,2001,2018,18
+Nagaland,other oilseeds,Kharif,2016,2018,3
+Odisha,Arhar/Tur,Kharif,2001,2003,3
+Odisha,Arhar/Tur,Rabi,2001,2002,2
+Odisha,Bajra,Kharif,2001,2004,4
+Odisha,Castor seed,Kharif,2001,2004,4
+Odisha,Castor seed,Rabi,2001,2004,4
+Odisha,Coriander,Whole Year,2001,2004,4
+Odisha,Dry chillies,Whole Year,2001,2004,4
+Odisha,Garlic,Whole Year,2001,2004,4
+Odisha,Ginger,Kharif,2001,2004,4
+Odisha,Gram,Rabi,2001,2004,4
+Odisha,Groundnut,Autumn,2005,2018,14
+Odisha,Groundnut,Kharif,2001,2003,3
+Odisha,Groundnut,Summer,2005,2018,14
+Odisha,Groundnut,Winter,2005,2018,14
+Odisha,Horse-gram,Kharif,2001,2003,3
+Odisha,Horse-gram,Summer,2005,2018,14
+Odisha,Horse-gram,Winter,2005,2018,14
+Odisha,Jowar,Kharif,2001,2004,4
+Odisha,Jute,Autumn,2005,2018,14
+Odisha,Jute,Kharif,2001,2003,3
+Odisha,Linseed,Rabi,2001,2004,4
+Odisha,Maize,Autumn,2005,2018,14
+Odisha,Maize,Kharif,2001,2003,3
+Odisha,Maize,Summer,2005,2018,14
+Odisha,Maize,Winter,2005,2018,14
+Odisha,Masoor,Rabi,2002,2004,3
+Odisha,Moong(Green Gram),Autumn,2005,2018,14
+Odisha,Moong(Green Gram),Kharif,2001,2003,3
+Odisha,Moong(Green Gram),Summer,2005,2018,14
+Odisha,Moong(Green Gram),Winter,2005,2018,14
+Odisha,Niger seed,Kharif,2001,2003,3
+Odisha,Niger seed,Rabi,2001,2004,4
+Odisha,Niger seed,Winter,2017,2018,2
+Odisha,Onion,Whole Year,2001,2004,4
+Odisha,Other  Rabi pulses,Rabi,2001,2004,4
+Odisha,Other Kharif pulses,Kharif,2001,2003,3
+Odisha,Potato,Whole Year,2001,2003,3
+Odisha,Potato,Winter,2005,2018,14
+Odisha,Ragi,Autumn,2005,2018,14
+Odisha,Ragi,Kharif,2001,2003,3
+Odisha,Ragi,Summer,2005,2018,14
+Odisha,Ragi,Winter,2005,2018,14
+Odisha,Rapeseed &Mustard,Rabi,2001,2003,3
+Odisha,Rapeseed &Mustard,Winter,2005,2018,14
+Odisha,Rice,Autumn,2005,2018,14
+Odisha,Rice,Kharif,2002,2003,2
+Odisha,Rice,Summer,2005,2018,14
+Odisha,Rice,Winter,2005,2018,14
+Odisha,Safflower,Rabi,2001,2004,4
+Odisha,Sesamum,Autumn,2005,2018,14
+Odisha,Sesamum,Kharif,2001,2003,3
+Odisha,Sesamum,Summer,2005,2018,14
+Odisha,Sesamum,Winter,2005,2018,14
+Odisha,Small millets,Kharif,2001,2004,4
+Odisha,Sugarcane,Whole Year,2001,2003,3
+Odisha,Sugarcane,Winter,2005,2018,14
+Odisha,Sunflower,Kharif,2001,2003,3
+Odisha,Sunflower,Rabi,2001,2004,4
+Odisha,Sweet potato,Whole Year,2001,2004,4
+Odisha,Tobacco,Whole Year,2001,2004,4
+Odisha,Turmeric,Whole Year,2001,2004,4
+Odisha,Urad,Autumn,2005,2018,14
+Odisha,Urad,Kharif,2001,2003,3
+Odisha,Urad,Summer,2005,2018,14
+Odisha,Urad,Winter,2005,2018,14
+Odisha,Wheat,Rabi,2001,2003,3
+Odisha,Wheat,Summer,2005,2018,14
+Punjab,Arhar/Tur,Kharif,2001,2018,18
+Punjab,Bajra,Kharif,2003,2018,13
+Punjab,Barley,Rabi,2001,2018,18
+Punjab,Cotton(lint),Kharif,2001,2018,18
+Punjab,Gram,Rabi,2001,2018,18
+Punjab,Groundnut,Kharif,2001,2018,18
+Punjab,Guar seed,Kharif,2008,2018,11
+Punjab,Guar seed,Whole Year,2003,2006,4
+Punjab,Jowar,Kharif,2007,2009,3
+Punjab,Linseed,Rabi,2001,2001,1
+Punjab,Maize,Kharif,2001,2018,18
+Punjab,Masoor,Rabi,2001,2018,18
+Punjab,Moong(Green Gram),Kharif,2001,2018,18
+Punjab,Moong(Green Gram),Rabi,2018,2018,1
+Punjab,Moth,Kharif,2001,2006,6
+Punjab,Peas & beans (Pulses),Rabi,2006,2018,11
+Punjab,Rapeseed &Mustard,Rabi,2002,2018,17
+Punjab,Rice,Kharif,2001,2018,18
+Punjab,Sesamum,Kharif,2001,2018,18
+Punjab,Sugarcane,Whole Year,2001,2018,12
+Punjab,Sunflower,Rabi,2017,2018,2
+Punjab,Urad,Kharif,2003,2018,16
+Punjab,Wheat,Rabi,2001,2018,18
+Sikkim,Barley,Rabi,2001,2018,18
+Sikkim,Maize,Kharif,2001,2018,18
+Sikkim,Maize,Whole Year,2002,2002,1
+Sikkim,Other Cereals,Kharif,2017,2018,2
+Sikkim,Other Cereals,Rabi,2005,2010,6
+Sikkim,Other Kharif pulses,Kharif,2001,2018,16
+Sikkim,Potato,Whole Year,2003,2003,1
+Sikkim,Rapeseed &Mustard,Rabi,2001,2018,18
+Sikkim,Rice,Kharif,2001,2018,18
+Sikkim,Small millets,Kharif,2001,2018,18
+Sikkim,Soyabean,Kharif,2001,2018,18
+Sikkim,Urad,Kharif,2001,2018,18
+Sikkim,Wheat,Rabi,2001,2018,18
+Sikkim,other oilseeds,Kharif,2005,2005,1
+Sikkim,other oilseeds,Whole Year,2003,2003,1
+Tamil Nadu,Arecanut,Whole Year,2003,2018,12
+Tamil Nadu,Arhar/Tur,Kharif,2001,2018,7
+Tamil Nadu,Arhar/Tur,Whole Year,2007,2009,3
+Tamil Nadu,Bajra,Kharif,2001,2018,10
+Tamil Nadu,Bajra,Rabi,2014,2018,5
+Tamil Nadu,Bajra,Whole Year,2007,2009,3
+Tamil Nadu,Banana,Whole Year,2003,2018,12
+Tamil Nadu,Black pepper,Whole Year,2006,2018,9
+Tamil Nadu,Cardamom,Whole Year,2004,2018,11
+Tamil Nadu,Cashewnut,Whole Year,2003,2018,12
+Tamil Nadu,Castor seed,Kharif,2003,2018,9
+Tamil Nadu,Castor seed,Whole Year,2007,2009,3
+Tamil Nadu,Coriander,Whole Year,2003,2018,12
+Tamil Nadu,Cotton(lint),Kharif,2001,2018,13
+Tamil Nadu,Cotton(lint),Rabi,2014,2018,5
+Tamil Nadu,Cotton(lint),Whole Year,2007,2009,3
+Tamil Nadu,Cowpea(Lobia),Kharif,2018,2018,1
+Tamil Nadu,Cowpea(Lobia),Rabi,2018,2018,1
+Tamil Nadu,Dry chillies,Whole Year,2003,2018,12
+Tamil Nadu,Garlic,Whole Year,2003,2018,12
+Tamil Nadu,Ginger,Kharif,2004,2005,2
+Tamil Nadu,Ginger,Whole Year,2007,2018,8
+Tamil Nadu,Gram,Rabi,2003,2018,7
+Tamil Nadu,Gram,Whole Year,2007,2009,3
+Tamil Nadu,Groundnut,Kharif,2001,2018,13
+Tamil Nadu,Groundnut,Rabi,2014,2018,5
+Tamil Nadu,Groundnut,Whole Year,2007,2009,3
+Tamil Nadu,Horse-gram,Kharif,2003,2018,9
+Tamil Nadu,Horse-gram,Rabi,2014,2018,5
+Tamil Nadu,Horse-gram,Whole Year,2007,2009,3
+Tamil Nadu,Jowar,Kharif,2001,2018,10
+Tamil Nadu,Jowar,Rabi,2014,2018,5
+Tamil Nadu,Jowar,Whole Year,2007,2009,3
+Tamil Nadu,Maize,Kharif,2003,2018,11
+Tamil Nadu,Maize,Rabi,2014,2018,5
+Tamil Nadu,Maize,Whole Year,2007,2009,3
+Tamil Nadu,Masoor,Kharif,2015,2015,1
+Tamil Nadu,Moong(Green Gram),Kharif,2001,2018,11
+Tamil Nadu,Moong(Green Gram),Rabi,2014,2018,5
+Tamil Nadu,Moong(Green Gram),Whole Year,2007,2009,3
+Tamil Nadu,Niger seed,Kharif,2005,2005,1
+Tamil Nadu,Onion,Kharif,2014,2018,5
+Tamil Nadu,Onion,Rabi,2014,2018,5
+Tamil Nadu,Onion,Whole Year,2003,2009,7
+Tamil Nadu,Other  Rabi pulses,Rabi,2018,2018,1
+Tamil Nadu,Other Cereals,Kharif,2017,2018,2
+Tamil Nadu,Other Cereals,Rabi,2017,2018,2
+Tamil Nadu,Other Kharif pulses,Kharif,2003,2018,4
+Tamil Nadu,Potato,Kharif,2014,2018,5
+Tamil Nadu,Potato,Rabi,2014,2018,5
+Tamil Nadu,Potato,Whole Year,2003,2009,7
+Tamil Nadu,Ragi,Kharif,2001,2018,13
+Tamil Nadu,Ragi,Rabi,2014,2018,5
+Tamil Nadu,Ragi,Whole Year,2007,2009,3
+Tamil Nadu,Rapeseed &Mustard,Rabi,2003,2018,8
+Tamil Nadu,Rapeseed &Mustard,Whole Year,2007,2009,3
+Tamil Nadu,Rice,Autumn,2018,2018,1
+Tamil Nadu,Rice,Kharif,2001,2016,16
+Tamil Nadu,Rice,Summer,2018,2018,1
+Tamil Nadu,Rice,Winter,2018,2018,1
+Tamil Nadu,Sesamum,Kharif,2001,2018,10
+Tamil Nadu,Sesamum,Rabi,2014,2018,5
+Tamil Nadu,Sesamum,Whole Year,2007,2012,6
+Tamil Nadu,Small millets,Kharif,2003,2018,11
+Tamil Nadu,Small millets,Rabi,2015,2018,4
+Tamil Nadu,Sugarcane,Whole Year,2001,2018,18
+Tamil Nadu,Sunflower,Kharif,2001,2018,11
+Tamil Nadu,Sunflower,Rabi,2014,2018,5
+Tamil Nadu,Sunflower,Whole Year,2007,2009,3
+Tamil Nadu,Sweet potato,Whole Year,2003,2018,12
+Tamil Nadu,Tapioca,Whole Year,2003,2018,12
+Tamil Nadu,Tobacco,Whole Year,2006,2018,9
+Tamil Nadu,Turmeric,Whole Year,2003,2018,12
+Tamil Nadu,Urad,Kharif,2001,2018,11
+Tamil Nadu,Urad,Rabi,2014,2018,5
+Tamil Nadu,Urad,Whole Year,2007,2009,3
+Telangana,Arhar/Tur,Kharif,2014,2018,5
+Telangana,Arhar/Tur,Rabi,2014,2018,5
+Telangana,Bajra,Kharif,2014,2018,5
+Telangana,Bajra,Rabi,2014,2018,5
+Telangana,Banana,Kharif,2015,2018,4
+Telangana,Cashewnut,Kharif,2014,2018,5
+Telangana,Castor seed,Kharif,2014,2018,5
+Telangana,Castor seed,Rabi,2014,2018,5
+Telangana,Coriander,Kharif,2016,2018,3
+Telangana,Coriander,Rabi,2016,2018,3
+Telangana,Coriander,Whole Year,2014,2014,1
+Telangana,Cotton(lint),Kharif,2014,2018,5
+Telangana,Cowpea(Lobia),Kharif,2014,2018,5
+Telangana,Cowpea(Lobia),Rabi,2014,2018,5
+Telangana,Dry chillies,Kharif,2014,2018,5
+Telangana,Dry chillies,Rabi,2014,2018,5
+Telangana,Garlic,Rabi,2016,2018,3
+Telangana,Ginger,Kharif,2014,2018,5
+Telangana,Ginger,Rabi,2016,2016,1
+Telangana,Gram,Rabi,2014,2018,5
+Telangana,Groundnut,Kharif,2014,2018,5
+Telangana,Groundnut,Rabi,2014,2018,5
+Telangana,Horse-gram,Kharif,2014,2018,5
+Telangana,Horse-gram,Rabi,2014,2018,5
+Telangana,Jowar,Kharif,2014,2018,5
+Telangana,Jowar,Rabi,2014,2018,5
+Telangana,Linseed,Rabi,2014,2015,2
+Telangana,Maize,Kharif,2014,2018,5
+Telangana,Maize,Rabi,2014,2018,5
+Telangana,Masoor,Rabi,2014,2015,2
+Telangana,Mesta,Kharif,2014,2014,1
+Telangana,Mesta,Rabi,2014,2014,1
+Telangana,Moong(Green Gram),Kharif,2014,2018,5
+Telangana,Moong(Green Gram),Rabi,2014,2018,5
+Telangana,Onion,Kharif,2014,2018,5
+Telangana,Onion,Rabi,2014,2018,5
+Telangana,Other  Rabi pulses,Rabi,2014,2015,2
+Telangana,Other Kharif pulses,Kharif,2014,2015,2
+Telangana,Potato,Kharif,2017,2018,2
+Telangana,Potato,Rabi,2015,2018,4
+Telangana,Ragi,Kharif,2014,2018,5
+Telangana,Ragi,Rabi,2014,2018,5
+Telangana,Rapeseed &Mustard,Rabi,2014,2015,2
+Telangana,Rice,Kharif,2014,2018,5
+Telangana,Rice,Rabi,2014,2018,5
+Telangana,Safflower,Rabi,2014,2018,5
+Telangana,Sesamum,Kharif,2014,2018,5
+Telangana,Sesamum,Rabi,2014,2018,5
+Telangana,Small millets,Kharif,2014,2018,5
+Telangana,Small millets,Rabi,2016,2016,1
+Telangana,Soyabean,Kharif,2014,2018,5
+Telangana,Soyabean,Rabi,2014,2016,3
+Telangana,Sugarcane,Kharif,2014,2018,5
+Telangana,Sunflower,Kharif,2014,2018,5
+Telangana,Sunflower,Rabi,2014,2018,5
+Telangana,Sweet potato,Rabi,2015,2018,4
+Telangana,Tobacco,Kharif,2014,2018,5
+Telangana,Tobacco,Rabi,2014,2018,5
+Telangana,Turmeric,Kharif,2014,2018,5
+Telangana,Urad,Kharif,2014,2018,5
+Telangana,Urad,Rabi,2014,2018,5
+Telangana,Wheat,Rabi,2014,2018,5
+Telangana,other oilseeds,Kharif,2014,2015,2
+Tripura,Arhar/Tur,Kharif,2005,2018,14
+Tripura,Cotton(lint),Kharif,2001,2018,18
+Tripura,Cowpea(Lobia),Kharif,2016,2018,3
+Tripura,Gram,Rabi,2005,2018,14
+Tripura,Groundnut,Kharif,2005,2018,14
+Tripura,Groundnut,Rabi,2005,2018,14
+Tripura,Jowar,Kharif,2017,2018,2
+Tripura,Jute,Kharif,2005,2018,14
+Tripura,Linseed,Rabi,2017,2017,1
+Tripura,Maize,Kharif,2001,2018,18
+Tripura,Maize,Rabi,2016,2018,3
+Tripura,Masoor,Rabi,2005,2018,14
+Tripura,Mesta,Kharif,2005,2018,14
+Tripura,Moong(Green Gram),Kharif,2005,2018,14
+Tripura,Moong(Green Gram),Rabi,2005,2018,14
+Tripura,Moong(Green Gram),Whole Year,2001,2003,3
+Tripura,Other  Rabi pulses,Rabi,2005,2018,14
+Tripura,Other Kharif pulses,Kharif,2005,2018,14
+Tripura,Peas & beans (Pulses),Rabi,2005,2018,14
+Tripura,Potato,Whole Year,2001,2003,3
+Tripura,Rapeseed &Mustard,Rabi,2005,2018,14
+Tripura,Rice,Autumn,2017,2018,2
+Tripura,Rice,Kharif,2001,2018,18
+Tripura,Rice,Summer,2016,2018,3
+Tripura,Rice,Winter,2017,2018,2
+Tripura,Sesamum,Kharif,2005,2018,14
+Tripura,Small millets,Kharif,2017,2018,2
+Tripura,Soyabean,Kharif,2018,2018,1
+Tripura,Soyabean,Rabi,2017,2018,2
+Tripura,Sugarcane,Whole Year,2001,2018,18
+Tripura,Urad,Kharif,2005,2018,14
+Tripura,Urad,Rabi,2005,2018,14
+Tripura,Wheat,Rabi,2001,2018,18
+Uttar Pradesh,Arhar/Tur,Kharif,2001,2018,13
+Uttar Pradesh,Bajra,Kharif,2001,2018,18
+Uttar Pradesh,Banana,Summer,2009,2018,8
+Uttar Pradesh,Banana,Whole Year,2005,2006,2
+Uttar Pradesh,Barley,Rabi,2001,2018,18
+Uttar Pradesh,Coriander,Rabi,2008,2018,9
+Uttar Pradesh,Coriander,Whole Year,2006,2006,1
+Uttar Pradesh,Cotton(lint),Kharif,2001,2018,16
+Uttar Pradesh,Dry chillies,Kharif,2008,2018,11
+Uttar Pradesh,Dry chillies,Whole Year,2005,2006,2
+Uttar Pradesh,Garlic,Rabi,2009,2018,8
+Uttar Pradesh,Garlic,Whole Year,2005,2005,1
+Uttar Pradesh,Ginger,Kharif,2007,2018,10
+Uttar Pradesh,Gram,Rabi,2001,2018,18
+Uttar Pradesh,Groundnut,Kharif,2001,2018,16
+Uttar Pradesh,Guar seed,Kharif,2008,2018,11
+Uttar Pradesh,Guar seed,Whole Year,2005,2006,2
+Uttar Pradesh,Jowar,Kharif,2001,2018,18
+Uttar Pradesh,Linseed,Rabi,2001,2018,18
+Uttar Pradesh,Maize,Kharif,2001,2018,18
+Uttar Pradesh,Maize,Rabi,2001,2018,16
+Uttar Pradesh,Maize,Summer,2007,2018,12
+Uttar Pradesh,Masoor,Rabi,2001,2018,15
+Uttar Pradesh,Moong(Green Gram),Kharif,2001,2018,14
+Uttar Pradesh,Moong(Green Gram),Rabi,2001,2001,1
+Uttar Pradesh,Moong(Green Gram),Summer,2003,2018,12
+Uttar Pradesh,Moth,Kharif,2001,2003,3
+Uttar Pradesh,Onion,Rabi,2003,2018,13
+Uttar Pradesh,Onion,Summer,2003,2018,9
+Uttar Pradesh,Onion,Whole Year,2005,2005,1
+Uttar Pradesh,Other  Rabi pulses,Rabi,2007,2007,1
+Uttar Pradesh,Peas & beans (Pulses),Rabi,2001,2018,13
+Uttar Pradesh,Potato,Rabi,2005,2018,14
+Uttar Pradesh,Potato,Whole Year,2001,2003,3
+Uttar Pradesh,Ragi,Rabi,2003,2003,1
+Uttar Pradesh,Rapeseed &Mustard,Rabi,2001,2018,18
+Uttar Pradesh,Rice,Kharif,2001,2018,18
+Uttar Pradesh,Rice,Summer,2001,2018,15
+Uttar Pradesh,Sannhamp,Kharif,2005,2018,14
+Uttar Pradesh,Sannhamp,Whole Year,2003,2003,1
+Uttar Pradesh,Sesamum,Kharif,2001,2018,18
+Uttar Pradesh,Small millets,Kharif,2001,2018,16
+Uttar Pradesh,Small millets,Summer,2013,2018,6
+Uttar Pradesh,Soyabean,Kharif,2001,2018,18
+Uttar Pradesh,Sugarcane,Kharif,2005,2018,14
+Uttar Pradesh,Sugarcane,Whole Year,2001,2003,3
+Uttar Pradesh,Sunflower,Kharif,2002,2003,2
+Uttar Pradesh,Sunflower,Summer,2005,2018,14
+Uttar Pradesh,Sweet potato,Kharif,2007,2018,12
+Uttar Pradesh,Sweet potato,Whole Year,2005,2005,1
+Uttar Pradesh,Tobacco,Rabi,2007,2018,12
+Uttar Pradesh,Tobacco,Summer,2007,2018,10
+Uttar Pradesh,Tobacco,Whole Year,2002,2005,4
+Uttar Pradesh,Turmeric,Rabi,2005,2018,12
+Uttar Pradesh,Turmeric,Whole Year,2001,2003,3
+Uttar Pradesh,Urad,Kharif,2001,2018,14
+Uttar Pradesh,Urad,Rabi,2001,2001,1
+Uttar Pradesh,Urad,Summer,2003,2018,12
+Uttar Pradesh,Wheat,Rabi,2001,2018,18
+Uttarakhand,Arhar/Tur,Kharif,2001,2018,18
+Uttarakhand,Bajra,Kharif,2001,2015,9
+Uttarakhand,Barley,Rabi,2001,2018,18
+Uttarakhand,Garlic,Whole Year,2001,2018,18
+Uttarakhand,Gram,Rabi,2001,2018,18
+Uttarakhand,Groundnut,Kharif,2001,2018,18
+Uttarakhand,Horse-gram,Kharif,2001,2018,18
+Uttarakhand,Linseed,Rabi,2001,2014,7
+Uttarakhand,Maize,Kharif,2001,2018,18
+Uttarakhand,Maize,Rabi,2001,2010,3
+Uttarakhand,Maize,Summer,2004,2018,10
+Uttarakhand,Masoor,Rabi,2001,2018,18
+Uttarakhand,Moong(Green Gram),Kharif,2001,2018,15
+Uttarakhand,Moong(Green Gram),Rabi,2001,2010,3
+Uttarakhand,Moong(Green Gram),Summer,2003,2017,9
+Uttarakhand,Moth,Kharif,2001,2018,16
+Uttarakhand,Onion,Whole Year,2001,2018,18
+Uttarakhand,Other  Rabi pulses,Rabi,2001,2018,18
+Uttarakhand,Other Cereals,Kharif,2001,2018,12
+Uttarakhand,Other Cereals,Rabi,2001,2018,14
+Uttarakhand,Other Kharif pulses,Kharif,2001,2018,18
+Uttarakhand,Peas & beans (Pulses),Rabi,2001,2018,18
+Uttarakhand,Potato,Kharif,2001,2018,14
+Uttarakhand,Potato,Rabi,2001,2018,14
+Uttarakhand,Potato,Whole Year,2004,2005,2
+Uttarakhand,Ragi,Kharif,2001,2018,18
+Uttarakhand,Rapeseed &Mustard,Rabi,2001,2018,18
+Uttarakhand,Rice,Kharif,2001,2018,18
+Uttarakhand,Rice,Rabi,2001,2010,3
+Uttarakhand,Rice,Summer,2004,2018,10
+Uttarakhand,Sesamum,Kharif,2001,2018,18
+Uttarakhand,Small millets,Kharif,2001,2018,9
+Uttarakhand,Small millets,Rabi,2001,2002,2
+Uttarakhand,Soyabean,Kharif,2001,2018,18
+Uttarakhand,Sugarcane,Whole Year,2001,2018,18
+Uttarakhand,Sunflower,Kharif,2001,2016,12
+Uttarakhand,Tobacco,Whole Year,2001,2018,14
+Uttarakhand,Turmeric,Whole Year,2001,2018,14
+Uttarakhand,Urad,Kharif,2001,2018,18
+Uttarakhand,Urad,Rabi,2001,2010,3
+Uttarakhand,Urad,Summer,2004,2018,10
+Uttarakhand,Wheat,Rabi,2001,2018,18
+Uttarakhand,other oilseeds,Kharif,2004,2018,13
+Uttarakhand,other oilseeds,Rabi,2001,2018,18
+West Bengal,Arecanut,Whole Year,2001,2008,6
+West Bengal,Arhar/Tur,Kharif,2001,2003,3
+West Bengal,Arhar/Tur,Rabi,2005,2018,14
+West Bengal,Bajra,Kharif,2001,2018,18
+West Bengal,Barley,Rabi,2001,2018,18
+West Bengal,Cardamom,Whole Year,2002,2006,5
+West Bengal,Castor seed,Kharif,2001,2016,11
+West Bengal,Castor seed,Rabi,2005,2006,2
+West Bengal,Cotton(lint),Kharif,2001,2018,18
+West Bengal,Dry chillies,Whole Year,2001,2008,6
+West Bengal,Ginger,Kharif,2001,2008,8
+West Bengal,Gram,Rabi,2001,2018,18
+West Bengal,Groundnut,Autumn,2010,2018,9
+West Bengal,Groundnut,Kharif,2001,2008,4
+West Bengal,Groundnut,Rabi,2001,2018,14
+West Bengal,Groundnut,Summer,2001,2018,14
+West Bengal,Groundnut,Whole Year,2005,2006,2
+West Bengal,Horse-gram,Kharif,2011,2013,3
+West Bengal,Horse-gram,Rabi,2001,2018,13
+West Bengal,Jowar,Autumn,2015,2018,4
+West Bengal,Jowar,Kharif,2001,2009,9
+West Bengal,Jute,Kharif,2001,2018,18
+West Bengal,Khesari,Rabi,2001,2018,18
+West Bengal,Linseed,Rabi,2001,2018,18
+West Bengal,Maize,Autumn,2009,2018,10
+West Bengal,Maize,Kharif,2001,2007,7
+West Bengal,Maize,Rabi,2008,2018,11
+West Bengal,Maize,Summer,2008,2018,11
+West Bengal,Masoor,Rabi,2001,2018,18
+West Bengal,Mesta,Kharif,2001,2018,18
+West Bengal,Moong(Green Gram),Kharif,2001,2018,18
+West Bengal,Moong(Green Gram),Rabi,2001,2018,18
+West Bengal,Moong(Green Gram),Summer,2001,2018,18
+West Bengal,Moth,Rabi,2016,2016,1
+West Bengal,Niger seed,Kharif,2001,2018,18
+West Bengal,Other  Rabi pulses,Rabi,2011,2018,8
+West Bengal,Other Kharif pulses,Kharif,2001,2018,18
+West Bengal,Peas & beans (Pulses),Rabi,2001,2018,18
+West Bengal,Potato,Rabi,2010,2018,9
+West Bengal,Potato,Summer,2010,2018,9
+West Bengal,Potato,Whole Year,2001,2008,6
+West Bengal,Ragi,Autumn,2009,2018,8
+West Bengal,Ragi,Kharif,2001,2007,7
+West Bengal,Rapeseed &Mustard,Rabi,2001,2018,18
+West Bengal,Rice,Autumn,2001,2018,18
+West Bengal,Rice,Summer,2001,2018,18
+West Bengal,Rice,Winter,2001,2018,18
+West Bengal,Safflower,Kharif,2016,2018,3
+West Bengal,Safflower,Rabi,2001,2014,14
+West Bengal,Sannhamp,Kharif,2008,2018,11
+West Bengal,Sannhamp,Whole Year,2001,2006,6
+West Bengal,Sesamum,Autumn,2008,2018,11
+West Bengal,Sesamum,Summer,2008,2018,11
+West Bengal,Sesamum,Whole Year,2001,2006,4
+West Bengal,Sesamum,Winter,2008,2018,11
+West Bengal,Small millets,Autumn,2013,2018,6
+West Bengal,Small millets,Kharif,2001,2011,11
+West Bengal,Small millets,Rabi,2003,2018,16
+West Bengal,Soyabean,Kharif,2001,2018,18
+West Bengal,Sugarcane,Whole Year,2001,2018,18
+West Bengal,Sunflower,Kharif,2001,2018,18
+West Bengal,Tobacco,Whole Year,2001,2018,18
+West Bengal,Turmeric,Whole Year,2001,2008,8
+West Bengal,Urad,Kharif,2001,2018,18
+West Bengal,Urad,Rabi,2001,2018,18
+West Bengal,Wheat,Rabi,2001,2018,18

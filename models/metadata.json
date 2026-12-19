@@ -1,0 +1,307 @@
+{
+  "version": "regional-2018-v1",
+  "years": {
+    "train": [
+      2001,
+      2016
+    ],
+    "validation": [
+      2017,
+      2018
+    ],
+    "test": [
+      2019,
+      2019
+    ]
+  },
+  "target": "log1p_yield_t_ha",
+  "units": {
+    "seasonal_rain_mm": "mm",
+    "temp_mean_c": "\u00b0C",
+    "rh_pct": "%",
+    "fertilizer_kg_ha": "kg/ha",
+    "pesticide_kg_ha": "kg/ha",
+    "soil_ph": "pH",
+    "soil_organic_carbon_g_kg": "g/kg",
+    "soil_nitrogen_g_kg": "g/kg",
+    "solar_kwh_m2_day": "kWh/m\u00b2/day",
+    "wind_speed_m_s": "m/s",
+    "root_zone_wetness": "fraction",
+    "lag1_yield_t_ha": "t/ha"
+  },
+  "categories": {
+    "state_ut": [
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Odisha",
+      "Punjab",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "crop": [
+      "Arecanut",
+      "Arhar/Tur",
+      "Bajra",
+      "Banana",
+      "Barley",
+      "Black pepper",
+      "Cardamom",
+      "Cashewnut",
+      "Castor seed",
+      "Coriander",
+      "Cotton(lint)",
+      "Cowpea(Lobia)",
+      "Dry chillies",
+      "Garlic",
+      "Ginger",
+      "Gram",
+      "Groundnut",
+      "Guar seed",
+      "Horse-gram",
+      "Jowar",
+      "Jute",
+      "Khesari",
+      "Linseed",
+      "Maize",
+      "Masoor",
+      "Mesta",
+      "Moong(Green Gram)",
+      "Moth",
+      "Niger seed",
+      "Oilseeds total",
+      "Onion",
+      "Other  Rabi pulses",
+      "Other Cereals",
+      "Other Kharif pulses",
+      "Other Summer Pulses",
+      "Peas & beans (Pulses)",
+      "Potato",
+      "Ragi",
+      "Rapeseed &Mustard",
+      "Rice",
+      "Safflower",
+      "Sannhamp",
+      "Sesamum",
+      "Small millets",
+      "Soyabean",
+      "Sugarcane",
+      "Sunflower",
+      "Sweet potato",
+      "Tapioca",
+      "Tobacco",
+      "Turmeric",
+      "Urad",
+      "Wheat",
+      "other oilseeds"
+    ],
+    "season": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "soil_group_primary": [
+      "Alluvial",
+      "Black / Regur",
+      "Mountain / Forest",
+      "Red / Lateritic"
+    ]
+  },
+  "limitations": "Regional proxy inputs. Source labels and units require independent verification.",
+  "modes": {
+    "historical": {
+      "model": "CatBoost-5",
+      "features": [
+        "state_ut",
+        "crop",
+        "season",
+        "soil_group_primary",
+        "seasonal_rain_mm",
+        "temp_mean_c",
+        "rh_pct",
+        "fertilizer_kg_ha",
+        "pesticide_kg_ha",
+        "soil_ph",
+        "soil_organic_carbon_g_kg",
+        "soil_nitrogen_g_kg",
+        "solar_kwh_m2_day",
+        "wind_speed_m_s",
+        "root_zone_wetness",
+        "lag1_yield_t_ha"
+      ],
+      "validation": {
+        "n": 1865,
+        "mae": 1.0352138665071642,
+        "rmse": 10.075679116350242,
+        "r2": 0.5979069462585425,
+        "log_mae": 0.10285200430122582,
+        "log_rmse": 0.1957079060253553
+      },
+      "test": {
+        "n": 926,
+        "mae": 0.8176827803967198,
+        "rmse": 4.420355181377055,
+        "r2": 0.857840796094687,
+        "log_mae": 0.09594232395311253,
+        "log_rmse": 0.1874564330101728
+      },
+      "encoding": "native CatBoost",
+      "ranges": {
+        "seasonal_rain_mm": [
+          0.0,
+          5244.36
+        ],
+        "temp_mean_c": [
+          1.179,
+          35.185
+        ],
+        "rh_pct": [
+          17.469,
+          93.227
+        ],
+        "fertilizer_kg_ha": [
+          94.66999996852034,
+          167.52000006484474
+        ],
+        "pesticide_kg_ha": [
+          0.09,
+          0.38
+        ],
+        "soil_ph": [
+          5.0,
+          7.8
+        ],
+        "soil_organic_carbon_g_kg": [
+          9.6,
+          51.3
+        ],
+        "soil_nitrogen_g_kg": [
+          0.86,
+          9.125
+        ],
+        "solar_kwh_m2_day": [
+          3.065,
+          7.51
+        ],
+        "wind_speed_m_s": [
+          0.041,
+          4.267
+        ],
+        "root_zone_wetness": [
+          0.33,
+          0.994
+        ],
+        "lag1_yield_t_ha": [
+          0.0,
+          381.42
+        ]
+      }
+    },
+    "scenario": {
+      "model": "XGBoost-8",
+      "features": [
+        "state_ut",
+        "crop",
+        "season",
+        "soil_group_primary",
+        "seasonal_rain_mm",
+        "temp_mean_c",
+        "rh_pct",
+        "fertilizer_kg_ha",
+        "pesticide_kg_ha",
+        "soil_ph",
+        "soil_organic_carbon_g_kg",
+        "soil_nitrogen_g_kg",
+        "solar_kwh_m2_day",
+        "wind_speed_m_s",
+        "root_zone_wetness"
+      ],
+      "validation": {
+        "n": 1865,
+        "mae": 1.3450165307188178,
+        "rmse": 10.826153803411401,
+        "r2": 0.5357773780926567,
+        "log_mae": 0.148987189242679,
+        "log_rmse": 0.26254618508102545
+      },
+      "test": {
+        "n": 926,
+        "mae": 1.122023434916534,
+        "rmse": 4.119923702839302,
+        "r2": 0.8765079512399331,
+        "log_mae": 0.14829377880253833,
+        "log_rmse": 0.23981364409854544
+      },
+      "encoding": "one-hot + standardized numeric",
+      "ranges": {
+        "seasonal_rain_mm": [
+          0.0,
+          5244.36
+        ],
+        "temp_mean_c": [
+          1.179,
+          35.185
+        ],
+        "rh_pct": [
+          17.469,
+          93.227
+        ],
+        "fertilizer_kg_ha": [
+          94.66999996852034,
+          167.52000006484474
+        ],
+        "pesticide_kg_ha": [
+          0.09,
+          0.38
+        ],
+        "soil_ph": [
+          5.0,
+          7.8
+        ],
+        "soil_organic_carbon_g_kg": [
+          9.6,
+          51.3
+        ],
+        "soil_nitrogen_g_kg": [
+          0.86,
+          9.125
+        ],
+        "solar_kwh_m2_day": [
+          3.065,
+          7.51
+        ],
+        "wind_speed_m_s": [
+          0.041,
+          4.267
+        ],
+        "root_zone_wetness": [
+          0.33,
+          0.994
+        ]
+      }
+    }
+  }
+}

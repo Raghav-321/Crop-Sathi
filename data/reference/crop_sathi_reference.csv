@@ -1,0 +1,952 @@
+No.,State,Crop,Season,water_min_mm,water_max_mm,surface_example_mm,temp_min_c,temp_max_c,ph_min,ph_max,annual_rainfall_min_mm,annual_rainfall_max_mm,soil,sowing_window,harvest_window,practices,water_source,soil_climate_source,calendar_source,surface_source,guidance_status,local_validation_required
+1,Andhra Pradesh,Arecanut,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+2,Andhra Pradesh,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+3,Andhra Pradesh,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+4,Andhra Pradesh,Cashewnut,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+5,Andhra Pradesh,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+6,Andhra Pradesh,Coriander,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+7,Andhra Pradesh,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+8,Andhra Pradesh,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+9,Andhra Pradesh,Dry chillies,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+10,Andhra Pradesh,Ginger,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+11,Andhra Pradesh,Gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+12,Andhra Pradesh,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+13,Andhra Pradesh,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+14,Andhra Pradesh,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+15,Andhra Pradesh,Linseed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+16,Andhra Pradesh,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+17,Andhra Pradesh,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+18,Andhra Pradesh,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+19,Andhra Pradesh,Onion,Kharif,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+20,Andhra Pradesh,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+21,Andhra Pradesh,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+22,Andhra Pradesh,Rapeseed &Mustard,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+23,Andhra Pradesh,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+24,Andhra Pradesh,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+25,Andhra Pradesh,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+26,Andhra Pradesh,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+27,Andhra Pradesh,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+28,Andhra Pradesh,Sweet potato,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+29,Andhra Pradesh,Tapioca,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+30,Andhra Pradesh,Tobacco,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+31,Andhra Pradesh,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+32,Andhra Pradesh,Arhar/Tur,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+33,Andhra Pradesh,Bajra,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+34,Andhra Pradesh,Castor seed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+35,Andhra Pradesh,Coriander,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+36,Andhra Pradesh,Cotton(lint),Rabi,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+37,Andhra Pradesh,Cowpea(Lobia),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+38,Andhra Pradesh,Dry chillies,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+39,Andhra Pradesh,Ginger,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+40,Andhra Pradesh,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+41,Andhra Pradesh,Groundnut,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+42,Andhra Pradesh,Horse-gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+43,Andhra Pradesh,Jowar,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+44,Andhra Pradesh,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+45,Andhra Pradesh,Mesta,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+46,Andhra Pradesh,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+47,Andhra Pradesh,Niger seed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+48,Andhra Pradesh,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+49,Andhra Pradesh,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+50,Andhra Pradesh,Ragi,Rabi,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+51,Andhra Pradesh,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+52,Andhra Pradesh,Rice,Rabi,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+53,Andhra Pradesh,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+54,Andhra Pradesh,Sesamum,Rabi,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+55,Andhra Pradesh,Small millets,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+56,Andhra Pradesh,Soyabean,Rabi,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+57,Andhra Pradesh,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+58,Andhra Pradesh,Sweet potato,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+59,Andhra Pradesh,Tapioca,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+60,Andhra Pradesh,Tobacco,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+61,Andhra Pradesh,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+62,Andhra Pradesh,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+63,Andhra Pradesh,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+64,Andhra Pradesh,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+65,Arunachal Pradesh,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+66,Arunachal Pradesh,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+67,Arunachal Pradesh,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+68,Arunachal Pradesh,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+69,Arunachal Pradesh,Peas & beans (Pulses),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+70,Arunachal Pradesh,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+71,Arunachal Pradesh,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+72,Arunachal Pradesh,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+73,Arunachal Pradesh,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+74,Arunachal Pradesh,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+75,Arunachal Pradesh,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+76,Arunachal Pradesh,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+77,Arunachal Pradesh,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+78,Arunachal Pradesh,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+79,Arunachal Pradesh,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+80,Arunachal Pradesh,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+81,Arunachal Pradesh,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+82,Arunachal Pradesh,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+83,Arunachal Pradesh,Potato,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+84,Arunachal Pradesh,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+85,Arunachal Pradesh,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+86,Assam,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+87,Assam,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+88,Assam,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+89,Assam,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+90,Assam,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+91,Assam,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+92,Assam,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+93,Assam,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+94,Assam,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+95,Assam,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+96,Assam,Arecanut,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+97,Assam,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+98,Assam,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+99,Assam,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+100,Assam,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+101,Assam,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+102,Assam,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+103,Assam,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+104,Assam,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+105,Assam,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+106,Assam,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+107,Assam,Black pepper,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+108,Assam,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+109,Assam,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+110,Assam,Onion,Whole Year,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+111,Assam,Potato,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+112,Assam,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+113,Assam,Sweet potato,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+114,Assam,Tapioca,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+115,Assam,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+116,Assam,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+117,Assam,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+118,Bihar,Maize,Autumn,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+119,Bihar,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+120,Bihar,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+121,Bihar,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+122,Bihar,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+123,Bihar,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+124,Bihar,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+125,Bihar,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+126,Bihar,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+127,Bihar,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+128,Bihar,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+129,Bihar,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+130,Bihar,Sannhamp,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+131,Bihar,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+132,Bihar,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+133,Bihar,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+134,Bihar,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+135,Bihar,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+136,Bihar,Khesari,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+137,Bihar,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+138,Bihar,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+139,Bihar,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+140,Bihar,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+141,Bihar,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+142,Bihar,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+143,Bihar,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+144,Bihar,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+145,Bihar,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+146,Bihar,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+147,Bihar,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+148,Bihar,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+149,Bihar,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+150,Bihar,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+151,Bihar,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+152,Bihar,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+153,Bihar,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+154,Bihar,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+155,Bihar,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+156,Bihar,Potato,Winter,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+157,Bihar,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+158,Chhattisgarh,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+159,Chhattisgarh,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+160,Chhattisgarh,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+161,Chhattisgarh,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+162,Chhattisgarh,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+163,Chhattisgarh,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+164,Chhattisgarh,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+165,Chhattisgarh,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+166,Chhattisgarh,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+167,Chhattisgarh,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+168,Chhattisgarh,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+169,Chhattisgarh,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+170,Chhattisgarh,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+171,Chhattisgarh,Sannhamp,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+172,Chhattisgarh,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+173,Chhattisgarh,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+174,Chhattisgarh,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",15–30 June; after monsoon onset and 100 mm rain,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,https://icar-nsri.res.in/pdfdoc/Advisory2026/June%288-14%29%2C%202026.pdf,,regional_partial,True
+175,Chhattisgarh,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+176,Chhattisgarh,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+177,Chhattisgarh,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+178,Chhattisgarh,Castor seed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+179,Chhattisgarh,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+180,Chhattisgarh,Horse-gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+181,Chhattisgarh,Khesari,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+182,Chhattisgarh,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+183,Chhattisgarh,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+184,Chhattisgarh,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+185,Chhattisgarh,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+186,Chhattisgarh,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+187,Chhattisgarh,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+188,Chhattisgarh,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+189,Chhattisgarh,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+190,Chhattisgarh,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+191,Chhattisgarh,Bajra,Whole Year,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+192,Chhattisgarh,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+193,Chhattisgarh,Cotton(lint),Whole Year,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+194,Chhattisgarh,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+195,Chhattisgarh,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+196,Chhattisgarh,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+197,Chhattisgarh,Jowar,Whole Year,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+198,Chhattisgarh,Onion,Whole Year,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+199,Chhattisgarh,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+200,Chhattisgarh,Sweet potato,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+201,Chhattisgarh,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+202,Chhattisgarh,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+203,Goa,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+204,Goa,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+205,Goa,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+206,Goa,Groundnut,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+207,Goa,Rice,Rabi,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+208,Goa,Arecanut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+209,Goa,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+210,Goa,Black pepper,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+211,Goa,Cashewnut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+212,Goa,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+213,Goa,Sweet potato,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+214,Gujarat,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+215,Gujarat,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+216,Gujarat,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+217,Gujarat,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+218,Gujarat,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+219,Gujarat,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+220,Gujarat,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+221,Gujarat,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+222,Gujarat,Moth,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+223,Gujarat,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+224,Gujarat,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+225,Gujarat,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+226,Gujarat,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",20 June–5 July; after monsoon onset and 100 mm rain,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,https://icar-nsri.res.in/pdfdoc/Advisory2026/June%288-14%29%2C%202026.pdf,,regional_partial,True
+227,Gujarat,Tobacco,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+228,Gujarat,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+229,Gujarat,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+230,Gujarat,Jowar,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+231,Gujarat,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+232,Gujarat,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+233,Gujarat,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+234,Gujarat,Small millets,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+235,Gujarat,Tobacco,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+236,Gujarat,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+237,Gujarat,Bajra,Summer,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+238,Gujarat,Groundnut,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+239,Gujarat,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+240,Gujarat,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+241,Gujarat,Onion,Summer,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+242,Gujarat,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+243,Gujarat,Sesamum,Summer,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+244,Gujarat,Urad,Summer,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+245,Gujarat,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+246,Gujarat,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+247,Gujarat,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+248,Gujarat,Guar seed,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+249,Gujarat,Potato,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+250,Gujarat,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+251,Haryana,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+252,Haryana,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+253,Haryana,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+254,Haryana,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+255,Haryana,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+256,Haryana,Guar seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+257,Haryana,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+258,Haryana,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+259,Haryana,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+260,Haryana,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+261,Haryana,Moth,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+262,Haryana,Peas & beans (Pulses),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+263,Haryana,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+264,Haryana,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+265,Haryana,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+266,Haryana,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+267,Haryana,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+268,Haryana,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+269,Haryana,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+270,Haryana,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+271,Haryana,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+272,Haryana,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+273,Haryana,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+274,Haryana,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+275,Haryana,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+276,Haryana,Onion,Whole Year,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+277,Haryana,Potato,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+278,Haryana,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+279,Haryana,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+280,Himachal Pradesh,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+281,Himachal Pradesh,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+282,Himachal Pradesh,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+283,Himachal Pradesh,Dry chillies,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+284,Himachal Pradesh,Ginger,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+285,Himachal Pradesh,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+286,Himachal Pradesh,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+287,Himachal Pradesh,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+288,Himachal Pradesh,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+289,Himachal Pradesh,Moth,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+290,Himachal Pradesh,Peas & beans (Pulses),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+291,Himachal Pradesh,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+292,Himachal Pradesh,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+293,Himachal Pradesh,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+294,Himachal Pradesh,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+295,Himachal Pradesh,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+296,Himachal Pradesh,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+297,Himachal Pradesh,Turmeric,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+298,Himachal Pradesh,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+299,Himachal Pradesh,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+300,Himachal Pradesh,Coriander,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+301,Himachal Pradesh,Garlic,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+302,Himachal Pradesh,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+303,Himachal Pradesh,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+304,Himachal Pradesh,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+305,Himachal Pradesh,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+306,Himachal Pradesh,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+307,Himachal Pradesh,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+308,Himachal Pradesh,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+309,Himachal Pradesh,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+310,Himachal Pradesh,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+311,Jharkhand,Maize,Autumn,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+312,Jharkhand,Ragi,Autumn,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+313,Jharkhand,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+314,Jharkhand,Urad,Autumn,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+315,Jharkhand,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+316,Jharkhand,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+317,Jharkhand,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+318,Jharkhand,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+319,Jharkhand,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+320,Jharkhand,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+321,Jharkhand,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+322,Jharkhand,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+323,Jharkhand,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+324,Jharkhand,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+325,Jharkhand,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+326,Jharkhand,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+327,Jharkhand,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",15–30 June; after monsoon onset and 100 mm rain,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,https://icar-nsri.res.in/pdfdoc/Advisory2026/June%288-14%29%2C%202026.pdf,,regional_partial,True
+328,Jharkhand,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+329,Jharkhand,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+330,Jharkhand,Arhar/Tur,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+331,Jharkhand,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+332,Jharkhand,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+333,Jharkhand,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+334,Jharkhand,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+335,Jharkhand,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+336,Jharkhand,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+337,Jharkhand,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+338,Jharkhand,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+339,Jharkhand,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+340,Jharkhand,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+341,Jharkhand,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+342,Jharkhand,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+343,Jharkhand,Potato,Winter,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+344,Jharkhand,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+345,Karnataka,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+346,Karnataka,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+347,Karnataka,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+348,Karnataka,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+349,Karnataka,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+350,Karnataka,Dry chillies,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+351,Karnataka,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+352,Karnataka,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+353,Karnataka,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+354,Karnataka,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+355,Karnataka,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+356,Karnataka,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+357,Karnataka,Onion,Kharif,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+358,Karnataka,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+359,Karnataka,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+360,Karnataka,Rapeseed &Mustard,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+361,Karnataka,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+362,Karnataka,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+363,Karnataka,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+364,Karnataka,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+365,Karnataka,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+366,Karnataka,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+367,Karnataka,Cotton(lint),Rabi,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+368,Karnataka,Cowpea(Lobia),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+369,Karnataka,Dry chillies,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+370,Karnataka,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+371,Karnataka,Groundnut,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+372,Karnataka,Horse-gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+373,Karnataka,Jowar,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+374,Karnataka,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+375,Karnataka,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+376,Karnataka,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+377,Karnataka,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+378,Karnataka,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+379,Karnataka,Ragi,Rabi,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+380,Karnataka,Rice,Rabi,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+381,Karnataka,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+382,Karnataka,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+383,Karnataka,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+384,Karnataka,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+385,Karnataka,Bajra,Summer,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+386,Karnataka,Cotton(lint),Summer,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+387,Karnataka,Cowpea(Lobia),Summer,,,,,,,,,,,,,,,,,,research_pending,True
+388,Karnataka,Dry chillies,Summer,,,,,,,,,,,,,,,,,,research_pending,True
+389,Karnataka,Groundnut,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+390,Karnataka,Jowar,Summer,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+391,Karnataka,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+392,Karnataka,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+393,Karnataka,Onion,Summer,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+394,Karnataka,Potato,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+395,Karnataka,Ragi,Summer,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+396,Karnataka,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+397,Karnataka,Sunflower,Summer,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+398,Karnataka,Urad,Summer,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+399,Karnataka,Arecanut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+400,Karnataka,Black pepper,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+401,Karnataka,Cardamom,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+402,Karnataka,Cashewnut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+403,Karnataka,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+404,Karnataka,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+405,Karnataka,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+406,Karnataka,Mesta,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+407,Karnataka,Sannhamp,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+408,Karnataka,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+409,Karnataka,Sweet potato,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+410,Karnataka,Tapioca,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+411,Karnataka,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+412,Karnataka,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+413,Kerala,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+414,Kerala,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+415,Kerala,Arecanut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+416,Kerala,Arhar/Tur,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+417,Kerala,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+418,Kerala,Black pepper,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+419,Kerala,Cardamom,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+420,Kerala,Cashewnut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+421,Kerala,Cotton(lint),Whole Year,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+422,Kerala,Cowpea(Lobia),Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+423,Kerala,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+424,Kerala,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+425,Kerala,Groundnut,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+426,Kerala,Horse-gram,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+427,Kerala,Jowar,Whole Year,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+428,Kerala,Maize,Whole Year,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+429,Kerala,Moong(Green Gram),Whole Year,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+430,Kerala,Onion,Whole Year,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+431,Kerala,Potato,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+432,Kerala,Ragi,Whole Year,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+433,Kerala,Sesamum,Whole Year,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+434,Kerala,Small millets,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+435,Kerala,Soyabean,Whole Year,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+436,Kerala,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+437,Kerala,Sweet potato,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+438,Kerala,Tapioca,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+439,Kerala,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+440,Kerala,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+441,Kerala,Urad,Whole Year,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+442,Kerala,Wheat,Whole Year,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+443,Kerala,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+444,Madhya Pradesh,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+445,Madhya Pradesh,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+446,Madhya Pradesh,Barley,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+447,Madhya Pradesh,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+448,Madhya Pradesh,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+449,Madhya Pradesh,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+450,Madhya Pradesh,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+451,Madhya Pradesh,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+452,Madhya Pradesh,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+453,Madhya Pradesh,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+454,Madhya Pradesh,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+455,Madhya Pradesh,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+456,Madhya Pradesh,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+457,Madhya Pradesh,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+458,Madhya Pradesh,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+459,Madhya Pradesh,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",20 June–5 July; after monsoon onset and 100 mm rain,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,https://icar-nsri.res.in/pdfdoc/Advisory2026/June%288-14%29%2C%202026.pdf,,regional_partial,True
+460,Madhya Pradesh,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+461,Madhya Pradesh,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+462,Madhya Pradesh,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+463,Madhya Pradesh,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+464,Madhya Pradesh,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+465,Madhya Pradesh,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+466,Madhya Pradesh,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+467,Madhya Pradesh,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+468,Madhya Pradesh,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+469,Madhya Pradesh,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+470,Madhya Pradesh,Urad,Summer,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+471,Madhya Pradesh,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+472,Madhya Pradesh,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+473,Madhya Pradesh,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+474,Madhya Pradesh,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+475,Madhya Pradesh,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+476,Madhya Pradesh,Onion,Whole Year,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+477,Madhya Pradesh,Potato,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+478,Madhya Pradesh,Sesamum,Whole Year,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+479,Madhya Pradesh,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+480,Madhya Pradesh,Sweet potato,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+481,Madhya Pradesh,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+482,Maharashtra,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+483,Maharashtra,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+484,Maharashtra,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+485,Maharashtra,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+486,Maharashtra,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+487,Maharashtra,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+488,Maharashtra,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+489,Maharashtra,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+490,Maharashtra,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+491,Maharashtra,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+492,Maharashtra,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+493,Maharashtra,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+494,Maharashtra,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+495,Maharashtra,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+496,Maharashtra,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+497,Maharashtra,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+498,Maharashtra,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+499,Maharashtra,Jowar,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+500,Maharashtra,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+501,Maharashtra,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+502,Maharashtra,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+503,Maharashtra,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+504,Maharashtra,Sesamum,Rabi,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+505,Maharashtra,Small millets,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+506,Maharashtra,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+507,Maharashtra,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+508,Maharashtra,Groundnut,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+509,Maharashtra,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+510,Maharashtra,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+511,Maharashtra,Sesamum,Summer,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+512,Maharashtra,Sunflower,Summer,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+513,Maharashtra,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+514,Maharashtra,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+515,Manipur,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+516,Manipur,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+517,Manipur,Ginger,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+518,Manipur,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+519,Manipur,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+520,Manipur,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+521,Manipur,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+522,Manipur,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+523,Manipur,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+524,Manipur,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+525,Manipur,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+526,Manipur,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+527,Manipur,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+528,Manipur,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+529,Manipur,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+530,Manipur,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+531,Manipur,Cashewnut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+532,Manipur,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+533,Manipur,Potato,Whole Year,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+534,Manipur,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+535,Manipur,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+536,Meghalaya,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+537,Meghalaya,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+538,Meghalaya,Banana,Kharif,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+539,Meghalaya,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+540,Meghalaya,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+541,Meghalaya,Ginger,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+542,Meghalaya,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+543,Meghalaya,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+544,Meghalaya,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+545,Meghalaya,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+546,Meghalaya,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+547,Meghalaya,Sweet potato,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+548,Meghalaya,Tapioca,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+549,Meghalaya,Arecanut,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+550,Meghalaya,Black pepper,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+551,Meghalaya,Cashewnut,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+552,Meghalaya,Castor seed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+553,Meghalaya,Cowpea(Lobia),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+554,Meghalaya,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+555,Meghalaya,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+556,Meghalaya,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+557,Meghalaya,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+558,Meghalaya,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+559,Meghalaya,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+560,Meghalaya,Rice,Rabi,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+561,Meghalaya,Sesamum,Rabi,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+562,Meghalaya,Small millets,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+563,Meghalaya,Tobacco,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+564,Meghalaya,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+565,Meghalaya,Potato,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+566,Meghalaya,Arecanut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+567,Meghalaya,Black pepper,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+568,Meghalaya,Cashewnut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+569,Meghalaya,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+570,Meghalaya,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+571,Meghalaya,Maize,Whole Year,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+572,Meghalaya,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+573,Meghalaya,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+574,Meghalaya,Potato,Winter,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+575,Meghalaya,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+576,Mizoram,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+577,Mizoram,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+578,Mizoram,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+579,Mizoram,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+580,Mizoram,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+581,Mizoram,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+582,Mizoram,Rapeseed &Mustard,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+583,Mizoram,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+584,Mizoram,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+585,Mizoram,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+586,Mizoram,Tapioca,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+587,Mizoram,Tobacco,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+588,Mizoram,Arhar/Tur,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+589,Mizoram,Cowpea(Lobia),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+590,Mizoram,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+591,Mizoram,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+592,Mizoram,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+593,Mizoram,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+594,Mizoram,Rice,Rabi,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+595,Mizoram,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+596,Mizoram,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+597,Nagaland,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+598,Nagaland,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+599,Nagaland,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+600,Nagaland,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+601,Nagaland,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+602,Nagaland,Ginger,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+603,Nagaland,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+604,Nagaland,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+605,Nagaland,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+606,Nagaland,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+607,Nagaland,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+608,Nagaland,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+609,Nagaland,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+610,Nagaland,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+611,Nagaland,Peas & beans (Pulses),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+612,Nagaland,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+613,Nagaland,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+614,Nagaland,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+615,Nagaland,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+616,Nagaland,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+617,Nagaland,Sugarcane,Kharif,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+618,Nagaland,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+619,Nagaland,Sweet potato,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+620,Nagaland,Tapioca,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+621,Nagaland,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+622,Nagaland,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+623,Nagaland,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+624,Nagaland,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+625,Nagaland,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+626,Nagaland,Niger seed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+627,Nagaland,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+628,Nagaland,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+629,Nagaland,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+630,Nagaland,Rice,Rabi,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+631,Nagaland,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+632,Nagaland,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+633,Nagaland,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+634,Odisha,Groundnut,Autumn,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+635,Odisha,Jute,Autumn,,,,,,,,,,,,,,,,,,research_pending,True
+636,Odisha,Maize,Autumn,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+637,Odisha,Moong(Green Gram),Autumn,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+638,Odisha,Ragi,Autumn,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+639,Odisha,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+640,Odisha,Sesamum,Autumn,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+641,Odisha,Urad,Autumn,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+642,Odisha,Groundnut,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+643,Odisha,Horse-gram,Summer,,,,,,,,,,,,,,,,,,research_pending,True
+644,Odisha,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+645,Odisha,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+646,Odisha,Ragi,Summer,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+647,Odisha,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+648,Odisha,Sesamum,Summer,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+649,Odisha,Urad,Summer,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+650,Odisha,Wheat,Summer,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+651,Odisha,Groundnut,Winter,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+652,Odisha,Horse-gram,Winter,,,,,,,,,,,,,,,,,,research_pending,True
+653,Odisha,Maize,Winter,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+654,Odisha,Moong(Green Gram),Winter,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+655,Odisha,Niger seed,Winter,,,,,,,,,,,,,,,,,,research_pending,True
+656,Odisha,Potato,Winter,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+657,Odisha,Ragi,Winter,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+658,Odisha,Rapeseed &Mustard,Winter,,,,,,,,,,,,,,,,,,research_pending,True
+659,Odisha,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+660,Odisha,Sesamum,Winter,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+661,Odisha,Sugarcane,Winter,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+662,Odisha,Urad,Winter,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+663,Punjab,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+664,Punjab,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+665,Punjab,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+666,Punjab,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+667,Punjab,Guar seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+668,Punjab,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+669,Punjab,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+670,Punjab,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+671,Punjab,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+672,Punjab,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+673,Punjab,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+674,Punjab,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+675,Punjab,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+676,Punjab,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+677,Punjab,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+678,Punjab,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+679,Punjab,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+680,Punjab,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+681,Punjab,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+682,Sikkim,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+683,Sikkim,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+684,Sikkim,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+685,Sikkim,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+686,Sikkim,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+687,Sikkim,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+688,Sikkim,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+689,Sikkim,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+690,Tamil Nadu,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+691,Tamil Nadu,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+692,Tamil Nadu,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+693,Tamil Nadu,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+694,Tamil Nadu,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+695,Tamil Nadu,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+696,Tamil Nadu,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+697,Tamil Nadu,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+698,Tamil Nadu,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+699,Tamil Nadu,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+700,Tamil Nadu,Masoor,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+701,Tamil Nadu,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+702,Tamil Nadu,Onion,Kharif,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+703,Tamil Nadu,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+704,Tamil Nadu,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+705,Tamil Nadu,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+706,Tamil Nadu,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+707,Tamil Nadu,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+708,Tamil Nadu,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+709,Tamil Nadu,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+710,Tamil Nadu,Bajra,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+711,Tamil Nadu,Cotton(lint),Rabi,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+712,Tamil Nadu,Cowpea(Lobia),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+713,Tamil Nadu,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+714,Tamil Nadu,Groundnut,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+715,Tamil Nadu,Horse-gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+716,Tamil Nadu,Jowar,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+717,Tamil Nadu,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+718,Tamil Nadu,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+719,Tamil Nadu,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+720,Tamil Nadu,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+721,Tamil Nadu,Ragi,Rabi,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+722,Tamil Nadu,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+723,Tamil Nadu,Sesamum,Rabi,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+724,Tamil Nadu,Small millets,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+725,Tamil Nadu,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+726,Tamil Nadu,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+727,Tamil Nadu,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+728,Tamil Nadu,Arecanut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+729,Tamil Nadu,Banana,Whole Year,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+730,Tamil Nadu,Black pepper,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+731,Tamil Nadu,Cardamom,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+732,Tamil Nadu,Cashewnut,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+733,Tamil Nadu,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+734,Tamil Nadu,Dry chillies,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+735,Tamil Nadu,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+736,Tamil Nadu,Ginger,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+737,Tamil Nadu,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+738,Tamil Nadu,Sweet potato,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+739,Tamil Nadu,Tapioca,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+740,Tamil Nadu,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+741,Tamil Nadu,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+742,Tamil Nadu,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+743,Telangana,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+744,Telangana,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+745,Telangana,Banana,Kharif,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+746,Telangana,Cashewnut,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+747,Telangana,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+748,Telangana,Coriander,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+749,Telangana,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+750,Telangana,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+751,Telangana,Dry chillies,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+752,Telangana,Ginger,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+753,Telangana,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+754,Telangana,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+755,Telangana,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+756,Telangana,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+757,Telangana,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+758,Telangana,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+759,Telangana,Onion,Kharif,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+760,Telangana,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+761,Telangana,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+762,Telangana,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+763,Telangana,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+764,Telangana,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+765,Telangana,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+766,Telangana,Sugarcane,Kharif,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+767,Telangana,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+768,Telangana,Tobacco,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+769,Telangana,Turmeric,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+770,Telangana,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+771,Telangana,Arhar/Tur,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+772,Telangana,Bajra,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+773,Telangana,Castor seed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+774,Telangana,Coriander,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+775,Telangana,Cowpea(Lobia),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+776,Telangana,Dry chillies,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+777,Telangana,Garlic,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+778,Telangana,Ginger,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+779,Telangana,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+780,Telangana,Groundnut,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+781,Telangana,Horse-gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+782,Telangana,Jowar,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+783,Telangana,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+784,Telangana,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+785,Telangana,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+786,Telangana,Mesta,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+787,Telangana,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+788,Telangana,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+789,Telangana,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+790,Telangana,Ragi,Rabi,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+791,Telangana,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+792,Telangana,Rice,Rabi,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+793,Telangana,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+794,Telangana,Sesamum,Rabi,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+795,Telangana,Small millets,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+796,Telangana,Soyabean,Rabi,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+797,Telangana,Sunflower,Rabi,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+798,Telangana,Sweet potato,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+799,Telangana,Tobacco,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+800,Telangana,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+801,Telangana,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+802,Telangana,Coriander,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+803,Tripura,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+804,Tripura,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+805,Tripura,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+806,Tripura,Cowpea(Lobia),Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+807,Tripura,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+808,Tripura,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+809,Tripura,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+810,Tripura,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+811,Tripura,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+812,Tripura,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+813,Tripura,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+814,Tripura,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+815,Tripura,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+816,Tripura,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+817,Tripura,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+818,Tripura,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+819,Tripura,Groundnut,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+820,Tripura,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+821,Tripura,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+822,Tripura,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+823,Tripura,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+824,Tripura,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+825,Tripura,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+826,Tripura,Soyabean,Rabi,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+827,Tripura,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+828,Tripura,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+829,Tripura,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+830,Tripura,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+831,Tripura,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+832,Uttar Pradesh,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+833,Uttar Pradesh,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+834,Uttar Pradesh,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+835,Uttar Pradesh,Dry chillies,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+836,Uttar Pradesh,Ginger,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+837,Uttar Pradesh,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+838,Uttar Pradesh,Guar seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+839,Uttar Pradesh,Jowar,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+840,Uttar Pradesh,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+841,Uttar Pradesh,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+842,Uttar Pradesh,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+843,Uttar Pradesh,Sannhamp,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+844,Uttar Pradesh,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+845,Uttar Pradesh,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+846,Uttar Pradesh,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+847,Uttar Pradesh,Sugarcane,Kharif,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+848,Uttar Pradesh,Sweet potato,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+849,Uttar Pradesh,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+850,Uttar Pradesh,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+851,Uttar Pradesh,Coriander,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+852,Uttar Pradesh,Garlic,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+853,Uttar Pradesh,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+854,Uttar Pradesh,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+855,Uttar Pradesh,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+856,Uttar Pradesh,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+857,Uttar Pradesh,Onion,Rabi,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+858,Uttar Pradesh,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+859,Uttar Pradesh,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+860,Uttar Pradesh,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+861,Uttar Pradesh,Tobacco,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+862,Uttar Pradesh,Turmeric,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+863,Uttar Pradesh,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+864,Uttar Pradesh,Banana,Summer,1200,2200,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+865,Uttar Pradesh,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+866,Uttar Pradesh,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+867,Uttar Pradesh,Onion,Summer,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+868,Uttar Pradesh,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+869,Uttar Pradesh,Small millets,Summer,,,,,,,,,,,,,,,,,,research_pending,True
+870,Uttar Pradesh,Sunflower,Summer,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+871,Uttar Pradesh,Tobacco,Summer,,,,,,,,,,,,,,,,,,research_pending,True
+872,Uttar Pradesh,Urad,Summer,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+873,Uttarakhand,Arhar/Tur,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+874,Uttarakhand,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+875,Uttarakhand,Groundnut,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+876,Uttarakhand,Horse-gram,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+877,Uttarakhand,Maize,Kharif,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+878,Uttarakhand,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+879,Uttarakhand,Moth,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+880,Uttarakhand,Potato,Kharif,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+881,Uttarakhand,Ragi,Kharif,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+882,Uttarakhand,Rice,Kharif,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+883,Uttarakhand,Sesamum,Kharif,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+884,Uttarakhand,Small millets,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+885,Uttarakhand,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,,,general_partial,True
+886,Uttarakhand,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+887,Uttarakhand,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+888,Uttarakhand,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+889,Uttarakhand,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+890,Uttarakhand,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+891,Uttarakhand,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+892,Uttarakhand,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+893,Uttarakhand,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+894,Uttarakhand,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+895,Uttarakhand,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+896,Uttarakhand,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+897,Uttarakhand,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+898,Uttarakhand,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+899,Uttarakhand,Urad,Summer,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+900,Uttarakhand,Garlic,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+901,Uttarakhand,Onion,Whole Year,350,550,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+902,Uttarakhand,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+903,Uttarakhand,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+904,Uttarakhand,Turmeric,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+905,West Bengal,Groundnut,Autumn,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+906,West Bengal,Jowar,Autumn,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+907,West Bengal,Maize,Autumn,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+908,West Bengal,Ragi,Autumn,,,310,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+909,West Bengal,Rice,Autumn,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+910,West Bengal,Sesamum,Autumn,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+911,West Bengal,Small millets,Autumn,,,,,,,,,,,,,,,,,,research_pending,True
+912,West Bengal,Bajra,Kharif,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+913,West Bengal,Castor seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+914,West Bengal,Cotton(lint),Kharif,700,1300,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+915,West Bengal,Jute,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+916,West Bengal,Mesta,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+917,West Bengal,Moong(Green Gram),Kharif,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+918,West Bengal,Niger seed,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+919,West Bengal,Safflower,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+920,West Bengal,Sannhamp,Kharif,,,,,,,,,,,,,,,,,,research_pending,True
+921,West Bengal,Soyabean,Kharif,450,700,,26.5,30,6,7.5,,,"Fertile, freely draining loam",15–30 June; after monsoon onset and 100 mm rain,,Prevent standing water; prepare a level seedbed; use soil-test-based nutrient management.,https://www.fao.org/4/s2022e/s2022e02.htm,https://www.agritech.tnau.ac.in/horticulture/horti_vegetables_soybean.html,https://icar-nsri.res.in/pdfdoc/Advisory2026/June%288-14%29%2C%202026.pdf,,regional_partial,True
+922,West Bengal,Sunflower,Kharif,600,1000,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+923,West Bengal,Urad,Kharif,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+924,West Bengal,Arhar/Tur,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+925,West Bengal,Barley,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+926,West Bengal,Gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+927,West Bengal,Groundnut,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+928,West Bengal,Horse-gram,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+929,West Bengal,Khesari,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+930,West Bengal,Linseed,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+931,West Bengal,Maize,Rabi,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+932,West Bengal,Masoor,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+933,West Bengal,Moong(Green Gram),Rabi,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+934,West Bengal,Moth,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+935,West Bengal,Peas & beans (Pulses),Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+936,West Bengal,Potato,Rabi,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+937,West Bengal,Rapeseed &Mustard,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+938,West Bengal,Safflower,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+939,West Bengal,Small millets,Rabi,,,,,,,,,,,,,,,,,,research_pending,True
+940,West Bengal,Urad,Rabi,,,280,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+941,West Bengal,Wheat,Rabi,450,650,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+942,West Bengal,Groundnut,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+943,West Bengal,Maize,Summer,500,800,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+944,West Bengal,Moong(Green Gram),Summer,,,250,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html,general_partial,True
+945,West Bengal,Potato,Summer,500,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+946,West Bengal,Rice,Summer,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+947,West Bengal,Sesamum,Summer,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True
+948,West Bengal,Sugarcane,Whole Year,1500,2500,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+949,West Bengal,Tobacco,Whole Year,,,,,,,,,,,,,,,,,,research_pending,True
+950,West Bengal,Rice,Winter,450,700,,,,,,,,,,,,https://www.fao.org/4/s2022e/s2022e02.htm,,,,general_partial,True
+951,West Bengal,Sesamum,Winter,,,150,,,,,,,,,,,,,,https://www.agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html,general_partial,True

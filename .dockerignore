@@ -1,0 +1,14 @@
+*
+!requirements.txt
+!backend/
+!frontend/
+!src/
+!rules/
+!.streamlit/config.toml
+.streamlit/secrets.toml
+**/.env
+**/.env.*
+**/*.key
+**/*.pem
+**/__pycache__
+**/*.pyc

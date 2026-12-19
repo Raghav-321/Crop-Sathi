@@ -1,0 +1,11 @@
+﻿data_dir: data
+model_dir: models
+target: log1p_yield_t_ha
+seed: 42
+train: [2001, 2016]
+validation: [2017, 2018]
+test: [2019, 2019]
+depths: [5, 8]
+iterations: 350
+learning_rate: 0.065
+schema: src/feature_engineering.py

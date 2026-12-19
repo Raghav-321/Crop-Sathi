@@ -1,0 +1,22 @@
+﻿crop,state,growth_stage,parameter,minimum_value,maximum_value,unit,detail,source
+Rice,*,Season,Water use,450,700,mm,Seasonal crop water use excludes conveyance losses,https://www.fao.org/4/S2022E/s2022e02.htm
+Wheat,*,Season,Water use,450,650,mm,Seasonal crop water use excludes conveyance losses,https://www.fao.org/4/S2022E/s2022e02.htm
+Maize,*,Season,Water use,500,800,mm,Seasonal crop water use excludes conveyance losses,https://www.fao.org/4/S2022E/s2022e02.htm
+Soyabean,*,Season,Water use,450,700,mm,Seasonal crop water use excludes conveyance losses,https://www.fao.org/4/S2022E/s2022e02.htm
+Rice,*,Season,Temperature,16,27,°C,Broad growing phase,https://geoportal.natmo.gov.in/sites/default/files/RICE.pdf#page=1
+Rice,*,Season,Rainfall,1000,2000,mm,Growing phase,https://geoportal.natmo.gov.in/sites/default/files/RICE.pdf#page=1
+Rice,*,Season,Soil,,,,Water-retaining clay or clay loam,https://geoportal.natmo.gov.in/sites/default/files/RICE.pdf#page=1
+Rice,Kerala,Season,Soil pH,5,8,pH,Kerala guidance,https://keralaagriculture.gov.in/wp-content/uploads/2021/04/pop2016.pdf#page=9
+Rice,Kerala,Grain filling,Heat,,35,°C,Check grain filling risk above this value,https://keralaagriculture.gov.in/wp-content/uploads/2021/04/pop2016.pdf#page=9
+Wheat,*,Season,Soil pH,5.5,6.5,pH,Well-drained clay loam or silt loam,https://www.fao.org/4/al376e/al376e.pdf#page=8
+Wheat,*,Season,Soil,,,,Well-drained clay loam or silt loam,https://www.fao.org/4/al376e/al376e.pdf#page=8
+Wheat,*,Season,Temperature,25,25,°C,Approximate growing conditions,https://www.fao.org/4/al376e/al376e.pdf#page=8
+Wheat,*,Season,Annual rainfall,375,875,mm/year,Broad climate context only,https://www.fao.org/4/al376e/al376e.pdf#page=8
+Soyabean,*,Season,Soil pH,5.5,7.5,pH,Good drainage,https://feedipedia.review.fao.org/node/753
+Soyabean,*,Season,Soil,,,,Good drainage,https://feedipedia.review.fao.org/node/753
+Soyabean,*,Season,Day temperature,30,30,°C,Approximate growing conditions,https://feedipedia.review.fao.org/node/753
+Soyabean,*,Season,Annual rainfall,850,850,mm/year,Broad climate context only,https://feedipedia.review.fao.org/node/753
+Maize,*,Season,Soil pH,4.3,8.7,pH,Tolerance range only,https://feedipedia.review.fao.org/node/556
+Maize,*,Season,Soil,,,,Deep fertile soil with good drainage,https://feedipedia.review.fao.org/node/556
+Maize,*,Season,Day temperature,18,21,°C,Approximate growing conditions,https://feedipedia.review.fao.org/node/556
+Maize,*,Season,Annual rainfall,750,,mm/year,Broad climate context only,https://feedipedia.review.fao.org/node/556
