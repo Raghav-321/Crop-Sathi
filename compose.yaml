@@ -3,7 +3,18 @@ services:
     build: .
     image: crop-sathi:local
     ports: ["127.0.0.1:8000:8000"]
+    environment:
+      - CROP_ADMIN_ID
+      - SMTP_HOST
+      - SMTP_PORT
+      - SMTP_USER
+      - SMTP_PASSWORD
+      - SMTP_FROM
+      - TWILIO_ACCOUNT_SID
+      - TWILIO_AUTH_TOKEN
+      - TWILIO_FROM
     volumes:
+      - ./private:/app/private
       - ./models:/app/models:ro
       - ./data/reference:/app/data/reference:ro
     healthcheck:

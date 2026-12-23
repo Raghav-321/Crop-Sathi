@@ -12,3 +12,4 @@
 **/*.pem
 **/__pycache__
 **/*.pyc
+private/

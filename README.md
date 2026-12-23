@@ -11,10 +11,14 @@ docker compose up -d --build --wait
 docker compose ps
 ```
 
-Open [Crop Explorer](http://localhost:8501) or [FastAPI interactive docs](http://localhost:8000/docs). Choose Madhya Pradesh, Kharif and Rice. Continue to the simulator, change rainfall and generate a prediction. Open optimization and select Pests to see a general rule with its source. No login or cloud account is needed.
+Open [Crop Explorer](http://localhost:8501) or [FastAPI interactive docs](http://localhost:8000/docs). Create an account and log in. Choose Madhya Pradesh, Kharif and Rice. Continue to the simulator, change rainfall and generate a prediction. Open optimization and select Pests to see a general rule with its source. Use an email or phone number and an 8-128 character password. Ten-digit numbers default to India (+91). Contact verification is optional. See [account and photo setup](docs/Accounts.md).
+
+Run `python -m backend.auth` from the project directory to see the latest 100 registrations and successful logins in UTC. Keep `private/accounts.sqlite` private. Docker mounts the same directory. For API access, POST identifier and password as JSON to /auth/login and use the returned token in the Authorization header as Bearer <token>. Sessions expire after 24 hours or on POST /auth/logout.
+
+For the optional smoke test, set SMOKE_USER and SMOKE_PASSWORD in your shell to a registered test account.
 
 ```powershell
-Get-Content -Raw tests/smoke.py | docker compose exec -T frontend python -
+Get-Content -Raw tests/smoke.py | docker compose exec -T -e SMOKE_USER -e SMOKE_PASSWORD frontend python -
 docker compose logs --tail 60 api frontend
 docker compose down
 ```

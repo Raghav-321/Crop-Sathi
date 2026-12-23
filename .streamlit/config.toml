@@ -12,3 +12,6 @@ textColor="#ffffff"
 primaryColor="#c2f692"
 [browser]
 gatherUsageStats=false
+
+[server]
+enableStaticServing=true

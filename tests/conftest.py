@@ -9,7 +9,8 @@ from backend.main import app
 
 
 @pytest.fixture
-def client():
+def client(tmp_path, monkeypatch):
+    monkeypatch.setenv("ACCOUNT_DB", str(tmp_path / "accounts.sqlite"))
     # One event loop per test keeps the 951-request sweep inexpensive.
     with start_blocking_portal() as portal:
         session = httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url="http://testserver")
@@ -24,4 +25,9 @@ def client():
                 def post(self, path, **kwargs):
                     return self.request("POST", path, **kwargs)
 
-            yield LocalClient()
+            client = LocalClient()
+            credentials = dict(identifier="fixture@example.org", password="test-password")
+            client.post("/auth/register", json=credentials)
+            token = client.post("/auth/login", json=credentials).json()["token"]
+            session.headers["Authorization"] = "Bearer " + token
+            yield client

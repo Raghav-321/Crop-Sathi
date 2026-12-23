@@ -7,6 +7,12 @@ from backend.optimize import optimize,KEYWORDS
 
 app = FastAPI(title="Crop-Sathi",version="1.0")
 
+from fastapi import APIRouter, Depends
+from backend import auth
+
+app.include_router(auth.router)
+protected = APIRouter(dependencies=[Depends(auth.require_session)])
+
 @app.get("/health")
 def health():
     db.query("SELECT 1 FROM state_crops LIMIT 1")
@@ -15,17 +21,17 @@ def health():
         load_model(mode)
     return {"status":"ok"}
 
-@app.get("/metadata")
+@protected.get("/metadata")
 def model_info():
     return dict(**metadata(),problems=list(KEYWORDS))
 
-@app.get("/states")
+@protected.get("/states")
 def states():
     supported = [r["state"] for r in db.query("SELECT DISTINCT state FROM state_crops")]
     return sorted(set(supported)|{"Rajasthan"})
 
-@app.get("/crops")
-@app.get("/options")
+@protected.get("/crops")
+@protected.get("/options")
 def options(state:str,season:str|None=None):
     if state not in states():
         raise HTTPException(422,"Unknown state")
@@ -34,8 +40,8 @@ def options(state:str,season:str|None=None):
                       WHERE state=? AND (? IS NULL OR season=?) ORDER BY season,rank,crop""",
                       (state,season,season))
 
-@app.get("/conditions")
-@app.get("/crop-profile")
+@protected.get("/conditions")
+@protected.get("/crop-profile")
 def profile(state:str,crop:str,season:str):
     row = db.lookup(state,crop,season)
     req = db.requirements(state,crop)
@@ -46,10 +52,12 @@ def profile(state:str,crop:str,season:str):
     return dict(guidance=display,historical=row,requirements=req,calendar=calendar,practices=practices,missing=db.MISSING)
 
 # FastAPI reads the annotated request body and returns 422 before inference on bad inputs.
-@app.post("/predict",response_model=Prediction)
+@protected.post("/predict",response_model=Prediction)
 def prediction(data:Scenario):
     return predict(data)
 
-@app.post("/optimize")
+@protected.post("/optimize")
 def advice(data:Advice):
     return optimize(data)
+
+app.include_router(protected)

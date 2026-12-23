@@ -24,3 +24,6 @@ data/reference/*.sqlite
 *.sqlite-shm
 *.sqlite-wal
 data/reference/state_crop_mapping.csv
+
+/private/
+/pytest-auth-*/
